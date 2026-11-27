@@ -1,0 +1,34 @@
+{
+  "title": "Datos abiertos de precios, pureza HPLC y secuencias de péptidos de referencia en México (RUO)",
+  "upload_type": "dataset",
+  "description": "Conjunto de datos abiertos (CC BY 4.0) con precios en MXN por presentación y volumen, resultados de pureza HPLC por lote (etiqueta vs. medido) y secuencias/CAS verificados de 102 reactivos de referencia para investigación in vitro en México, publicado por Limitless Supply México (https://www.limitlesssupply.mx/datos/).",
+  "creators": [
+    {
+      "name": "Cuevas Flores, Pedro Tadeo",
+      "affiliation": "Limitless Supply México"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "language": "spa",
+  "keywords": [
+    "research peptides",
+    "peptidos de referencia",
+    "HPLC purity",
+    "certificate of analysis",
+    "Mexico",
+    "open data",
+    "RUO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.limitlesssupply.mx/datos/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.limitlesssupply.mx/estudio/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
