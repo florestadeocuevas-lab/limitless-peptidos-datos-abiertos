@@ -8,7 +8,7 @@ Conjunto de datos abiertos (**licencia CC BY 4.0**) sobre **precios en MXN por v
 - **Certificados de análisis por lote (COA):** [https://www.limitlesssupply.mx/verificar/](https://www.limitlesssupply.mx/verificar/)
 - **Alcance:** Exclusivamente investigación *in vitro* (*Research Use Only*, RUO). No incluye dosis ni protocolos de uso humano o veterinario.
 
-## Archivos incluidos (`corte 2026-11-25`)
+## Archivos incluidos (`corte 2026-11-29`)
 
 | Archivo | Contenido |
 |---|---|
