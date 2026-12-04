@@ -8,7 +8,7 @@ Conjunto de datos abiertos (**licencia CC BY 4.0**) sobre **precios en MXN por v
 - **Certificados de análisis por lote (COA):** [https://www.limitlesssupply.mx/verificar/](https://www.limitlesssupply.mx/verificar/)
 - **Alcance:** Exclusivamente investigación *in vitro* (*Research Use Only*, RUO). No incluye dosis ni protocolos de uso humano o veterinario.
 
-## Archivos incluidos (`corte 2026-11-29`)
+## Archivos incluidos (`corte 2026-12-04`)
 
 | Archivo | Contenido |
 |---|---|
@@ -18,7 +18,7 @@ Conjunto de datos abiertos (**licencia CC BY 4.0**) sobre **precios en MXN por v
 
 ## Cómo citar
 
-> Limitless Supply México (2026). *Datos abiertos de precios, pureza HPLC y secuencias de péptidos de referencia en México (corte 2026-11-25)*. CC BY 4.0. Disponible en: https://www.limitlesssupply.mx/datos/
+> Limitless Supply México (2026). *Datos abiertos de precios, pureza HPLC y secuencias de péptidos de referencia en México (corte 2026-12-04)*. CC BY 4.0. Disponible en: https://www.limitlesssupply.mx/datos/
 
 ## Licencia
 

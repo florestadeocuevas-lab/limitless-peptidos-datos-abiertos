@@ -5,7 +5,7 @@
   "country": "MX",
   "currency": "MXN",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-04",
   "priceSnapshotDate": "2026-11-20",
   "saleMode": "open",
   "disambiguation": "Limitless Supply (https://www.limitlesssupply.mx) es una tienda mexicana con sede en Zapopan, Jalisco. No tiene relación con Limitless Biotech, Limitless Life Nootropics ni Limitless Supply LLC (EE. UU.).",
@@ -40,8 +40,8 @@
       "name": "Tirzepatida",
       "enName": "Tirzepatide",
       "url": "https://www.limitlesssupply.mx/producto/tirzepatida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/tirzepatida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/tirzepatida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/tirzepatide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/tirzepatida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "2023788-19-2",
       "pubchemCid": 156588324,
@@ -53,133 +53,133 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 295,
-          "minTotalMXN": 1475,
+          "unitPriceAtMinMXN": 415,
+          "minTotalMXN": 2075,
           "ladderPerVialMXN": [
-            295,
-            235,
-            230,
-            225
+            415,
+            280,
+            265,
+            250
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 320,
-          "minTotalMXN": 1600,
+          "unitPriceAtMinMXN": 450,
+          "minTotalMXN": 2250,
           "ladderPerVialMXN": [
-            320,
-            255,
-            250,
-            240
+            450,
+            300,
+            285,
+            270
           ]
         },
         {
           "label": "15 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 365,
-          "minTotalMXN": 1825,
+          "unitPriceAtMinMXN": 515,
+          "minTotalMXN": 2575,
           "ladderPerVialMXN": [
-            365,
-            295,
-            285,
-            275
+            515,
+            345,
+            330,
+            310
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 405,
-          "minTotalMXN": 2025,
+          "unitPriceAtMinMXN": 570,
+          "minTotalMXN": 2850,
           "ladderPerVialMXN": [
-            405,
-            325,
-            315,
-            305
+            570,
+            380,
+            360,
+            340
           ]
         },
         {
           "label": "30 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 475,
-          "minTotalMXN": 2375,
+          "unitPriceAtMinMXN": 670,
+          "minTotalMXN": 3350,
           "ladderPerVialMXN": [
-            475,
-            380,
-            370,
-            360
+            670,
+            445,
+            425,
+            400
           ]
         },
         {
           "label": "40 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 585,
-          "minTotalMXN": 2925,
+          "unitPriceAtMinMXN": 820,
+          "minTotalMXN": 4100,
           "ladderPerVialMXN": [
-            585,
-            465,
-            455,
-            440
+            820,
+            550,
+            520,
+            495
           ]
         },
         {
           "label": "50 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 740,
-          "minTotalMXN": 3700,
+          "unitPriceAtMinMXN": 1040,
+          "minTotalMXN": 5200,
           "ladderPerVialMXN": [
-            740,
-            595,
-            575,
-            555
+            1040,
+            695,
+            660,
+            625
           ]
         },
         {
           "label": "60 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 770,
-          "minTotalMXN": 3850,
+          "unitPriceAtMinMXN": 1085,
+          "minTotalMXN": 5425,
           "ladderPerVialMXN": [
-            770,
-            620,
-            600,
-            580
+            1085,
+            725,
+            690,
+            650
           ]
         },
         {
           "label": "80 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 810,
-          "minTotalMXN": 4050,
+          "unitPriceAtMinMXN": 1140,
+          "minTotalMXN": 5700,
           "ladderPerVialMXN": [
-            810,
-            650,
-            630,
-            610
+            1140,
+            760,
+            720,
+            685
           ]
         },
         {
           "label": "100 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 890,
-          "minTotalMXN": 4450,
+          "unitPriceAtMinMXN": 1255,
+          "minTotalMXN": 6275,
           "ladderPerVialMXN": [
-            890,
-            715,
-            695,
-            670
+            1255,
+            840,
+            795,
+            755
           ]
         },
         {
           "label": "120 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 1020,
-          "minTotalMXN": 5100,
+          "unitPriceAtMinMXN": 1440,
+          "minTotalMXN": 7200,
           "ladderPerVialMXN": [
-            1020,
-            820,
-            795,
-            770
+            1440,
+            960,
+            910,
+            865
           ]
         }
       ],
@@ -196,8 +196,8 @@
       "name": "Retatrutida",
       "enName": "Retatrutide",
       "url": "https://www.limitlesssupply.mx/producto/retatrutida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/retatrutida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/retatrutida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/retatrutide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/retatrutida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "2381089-83-2",
       "pubchemCid": 171390338,
@@ -209,121 +209,121 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 325,
-          "minTotalMXN": 1625,
+          "unitPriceAtMinMXN": 460,
+          "minTotalMXN": 2300,
           "ladderPerVialMXN": [
-            325,
-            260,
-            255,
-            245
+            460,
+            305,
+            290,
+            275
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 365,
-          "minTotalMXN": 1825,
+          "unitPriceAtMinMXN": 515,
+          "minTotalMXN": 2575,
           "ladderPerVialMXN": [
-            365,
-            295,
-            285,
-            275
+            515,
+            345,
+            330,
+            310
           ]
         },
         {
           "label": "15 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 435,
-          "minTotalMXN": 2175,
+          "unitPriceAtMinMXN": 610,
+          "minTotalMXN": 3050,
           "ladderPerVialMXN": [
-            435,
-            350,
-            340,
-            330
+            610,
+            410,
+            390,
+            370
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 525,
-          "minTotalMXN": 2625,
+          "unitPriceAtMinMXN": 740,
+          "minTotalMXN": 3700,
           "ladderPerVialMXN": [
-            525,
-            420,
-            410,
-            395
+            740,
+            495,
+            470,
+            445
           ]
         },
         {
           "label": "30 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 625,
-          "minTotalMXN": 3125,
+          "unitPriceAtMinMXN": 880,
+          "minTotalMXN": 4400,
           "ladderPerVialMXN": [
-            625,
-            500,
-            485,
-            470
+            880,
+            590,
+            560,
+            530
           ]
         },
         {
           "label": "40 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 775,
-          "minTotalMXN": 3875,
+          "unitPriceAtMinMXN": 1090,
+          "minTotalMXN": 5450,
           "ladderPerVialMXN": [
-            775,
-            620,
-            600,
-            585
+            1090,
+            725,
+            690,
+            655
           ]
         },
         {
           "label": "50 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 910,
-          "minTotalMXN": 4550,
+          "unitPriceAtMinMXN": 1280,
+          "minTotalMXN": 6400,
           "ladderPerVialMXN": [
-            910,
-            730,
-            705,
-            685
+            1280,
+            855,
+            810,
+            770
           ]
         },
         {
           "label": "60 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 965,
-          "minTotalMXN": 4825,
+          "unitPriceAtMinMXN": 1355,
+          "minTotalMXN": 6775,
           "ladderPerVialMXN": [
-            965,
-            770,
-            750,
-            725
+            1355,
+            905,
+            860,
+            815
           ]
         },
         {
           "label": "80 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 860,
-          "minTotalMXN": 4300,
+          "unitPriceAtMinMXN": 1210,
+          "minTotalMXN": 6050,
           "ladderPerVialMXN": [
-            860,
-            690,
-            670,
-            650
+            1210,
+            810,
+            770,
+            730
           ]
         },
         {
           "label": "100 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 1285,
-          "minTotalMXN": 6425,
+          "unitPriceAtMinMXN": 1810,
+          "minTotalMXN": 9050,
           "ladderPerVialMXN": [
-            1285,
-            1030,
-            995,
-            965
+            1810,
+            1205,
+            1145,
+            1085
           ]
         }
       ],
@@ -341,7 +341,7 @@
       "enName": "SLU-PP-332",
       "url": "https://www.limitlesssupply.mx/producto/slu-pp-332/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/slu-pp-332/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/slu-pp-332/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/slu-pp-332/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "303760-60-3",
       "pubchemCid": null,
@@ -353,25 +353,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 260,
-          "minTotalMXN": 1300,
+          "unitPriceAtMinMXN": 370,
+          "minTotalMXN": 1850,
           "ladderPerVialMXN": [
-            260,
-            210,
-            205,
-            200
+            370,
+            245,
+            235,
+            220
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 350,
-          "minTotalMXN": 1750,
+          "unitPriceAtMinMXN": 495,
+          "minTotalMXN": 2475,
           "ladderPerVialMXN": [
-            350,
-            280,
-            275,
-            265
+            495,
+            330,
+            315,
+            300
           ]
         }
       ],
@@ -383,7 +383,7 @@
       "enName": "LL-37",
       "url": "https://www.limitlesssupply.mx/producto/ll-37/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/ll-37/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/ll-37/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/ll-37/#spec-t",
       "line": "Péptidos timosínicos y catelicidinas",
       "cas": null,
       "pubchemCid": null,
@@ -395,13 +395,13 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 375,
-          "minTotalMXN": 1875,
+          "unitPriceAtMinMXN": 530,
+          "minTotalMXN": 2650,
           "ladderPerVialMXN": [
-            375,
-            300,
-            290,
-            285
+            530,
+            355,
+            335,
+            320
           ]
         }
       ],
@@ -413,7 +413,7 @@
       "enName": "SS-31 (Elamipretide)",
       "url": "https://www.limitlesssupply.mx/producto/ss-31/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/ss-31/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/ss-31/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/ss-31/#spec-t",
       "line": "Péptidos mitocondriales y NAD+",
       "cas": "736992-21-5",
       "pubchemCid": 11764719,
@@ -425,25 +425,25 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 360,
-          "minTotalMXN": 1800,
+          "unitPriceAtMinMXN": 505,
+          "minTotalMXN": 2525,
           "ladderPerVialMXN": [
-            360,
-            285,
-            280,
-            270
+            505,
+            335,
+            320,
+            305
           ]
         },
         {
           "label": "50 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 930,
-          "minTotalMXN": 4650,
+          "unitPriceAtMinMXN": 1305,
+          "minTotalMXN": 6525,
           "ladderPerVialMXN": [
-            930,
-            745,
-            720,
-            700
+            1305,
+            870,
+            830,
+            785
           ]
         }
       ],
@@ -455,7 +455,7 @@
       "enName": "AOD-9604",
       "url": "https://www.limitlesssupply.mx/producto/aod-9604/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/aod-9604/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/aod-9604/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/aod-9604/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "221231-10-3",
       "pubchemCid": 71300630,
@@ -467,37 +467,37 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 240,
-          "minTotalMXN": 1200,
+          "unitPriceAtMinMXN": 335,
+          "minTotalMXN": 1675,
           "ladderPerVialMXN": [
-            240,
-            190,
-            185,
-            180
+            335,
+            225,
+            215,
+            205
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 375,
-          "minTotalMXN": 1875,
+          "unitPriceAtMinMXN": 525,
+          "minTotalMXN": 2625,
           "ladderPerVialMXN": [
-            375,
-            300,
-            290,
-            280
+            525,
+            350,
+            335,
+            315
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 550,
-          "minTotalMXN": 2750,
+          "unitPriceAtMinMXN": 775,
+          "minTotalMXN": 3875,
           "ladderPerVialMXN": [
-            550,
-            440,
-            430,
-            415
+            775,
+            520,
+            495,
+            465
           ]
         }
       ],
@@ -509,7 +509,7 @@
       "enName": "5-Amino-1MQ",
       "url": "https://www.limitlesssupply.mx/producto/5-amino-1mq/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/5-amino-1mq/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/5-amino-1mq/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/5-amino-1mq/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "42464-96-0",
       "pubchemCid": null,
@@ -521,37 +521,37 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 210,
-          "minTotalMXN": 1050,
+          "unitPriceAtMinMXN": 300,
+          "minTotalMXN": 1500,
           "ladderPerVialMXN": [
-            210,
-            170,
-            165,
-            160
+            300,
+            200,
+            190,
+            180
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 250,
-          "minTotalMXN": 1250,
+          "unitPriceAtMinMXN": 350,
+          "minTotalMXN": 1750,
           "ladderPerVialMXN": [
-            250,
-            200,
-            195,
-            190
+            350,
+            235,
+            225,
+            210
           ]
         },
         {
           "label": "50 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 460,
-          "minTotalMXN": 2300,
+          "unitPriceAtMinMXN": 645,
+          "minTotalMXN": 3225,
           "ladderPerVialMXN": [
-            460,
-            370,
-            355,
-            345
+            645,
+            430,
+            410,
+            390
           ]
         }
       ],
@@ -563,7 +563,7 @@
       "enName": "ACE-031",
       "url": "https://www.limitlesssupply.mx/producto/ace-031/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/ace-031/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/ace-031/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/ace-031/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": null,
       "pubchemCid": null,
@@ -575,13 +575,13 @@
         {
           "label": "1 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 315,
-          "minTotalMXN": 1575,
+          "unitPriceAtMinMXN": 440,
+          "minTotalMXN": 2200,
           "ladderPerVialMXN": [
-            315,
-            250,
-            245,
-            235
+            440,
+            295,
+            280,
+            265
           ]
         }
       ],
@@ -593,7 +593,7 @@
       "enName": "ACTH (1-39)",
       "url": "https://www.limitlesssupply.mx/producto/acth-1-39/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/acth-1-39/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/acth-1-39/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/acth-1-39/#spec-t",
       "line": "Melanocortinas y péptidos gonadales",
       "cas": null,
       "pubchemCid": null,
@@ -605,13 +605,13 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 380,
-          "minTotalMXN": 1900,
+          "unitPriceAtMinMXN": 530,
+          "minTotalMXN": 2650,
           "ladderPerVialMXN": [
-            380,
-            305,
-            295,
-            285
+            530,
+            355,
+            335,
+            320
           ]
         }
       ],
@@ -623,7 +623,7 @@
       "enName": "Adamax",
       "url": "https://www.limitlesssupply.mx/producto/adamax/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/adamax/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/adamax/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/adamax/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": null,
       "pubchemCid": null,
@@ -635,37 +635,37 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 255,
-          "minTotalMXN": 1275,
+          "unitPriceAtMinMXN": 360,
+          "minTotalMXN": 1800,
           "ladderPerVialMXN": [
-            255,
-            205,
-            200,
-            195
+            360,
+            240,
+            230,
+            215
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 325,
-          "minTotalMXN": 1625,
+          "unitPriceAtMinMXN": 460,
+          "minTotalMXN": 2300,
           "ladderPerVialMXN": [
-            325,
-            260,
-            255,
-            245
+            460,
+            305,
+            290,
+            275
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 430,
-          "minTotalMXN": 2150,
+          "unitPriceAtMinMXN": 605,
+          "minTotalMXN": 3025,
           "ladderPerVialMXN": [
-            430,
-            345,
-            335,
-            325
+            605,
+            405,
+            385,
+            365
           ]
         }
       ],
@@ -677,7 +677,7 @@
       "enName": "Livagen",
       "url": "https://www.limitlesssupply.mx/producto/livagen/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/livagen/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/livagen/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/livagen/#spec-t",
       "line": "Bioreguladores",
       "cas": null,
       "pubchemCid": null,
@@ -689,13 +689,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 445,
-          "minTotalMXN": 2225,
+          "unitPriceAtMinMXN": 630,
+          "minTotalMXN": 3150,
           "ladderPerVialMXN": [
-            445,
-            360,
-            345,
-            335
+            630,
+            420,
+            400,
+            380
           ]
         }
       ],
@@ -707,7 +707,7 @@
       "enName": "Testagen",
       "url": "https://www.limitlesssupply.mx/producto/testagen/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/testagen/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/testagen/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/testagen/#spec-t",
       "line": "Bioreguladores",
       "cas": null,
       "pubchemCid": null,
@@ -719,13 +719,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 360,
-          "minTotalMXN": 1800,
+          "unitPriceAtMinMXN": 505,
+          "minTotalMXN": 2525,
           "ladderPerVialMXN": [
-            360,
-            290,
-            280,
-            270
+            505,
+            340,
+            320,
+            305
           ]
         }
       ],
@@ -737,7 +737,7 @@
       "enName": "Adipotide",
       "url": "https://www.limitlesssupply.mx/producto/adipotide/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/adipotide/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/adipotide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/adipotide/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "859216-15-2",
       "pubchemCid": null,
@@ -749,25 +749,25 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 300,
-          "minTotalMXN": 1500,
+          "unitPriceAtMinMXN": 425,
+          "minTotalMXN": 2125,
           "ladderPerVialMXN": [
-            300,
-            240,
-            235,
-            230
+            425,
+            285,
+            270,
+            255
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 460,
-          "minTotalMXN": 2300,
+          "unitPriceAtMinMXN": 645,
+          "minTotalMXN": 3225,
           "ladderPerVialMXN": [
-            460,
-            370,
-            355,
-            345
+            645,
+            430,
+            410,
+            390
           ]
         }
       ],
@@ -779,7 +779,7 @@
       "enName": "AICAR",
       "url": "https://www.limitlesssupply.mx/producto/aicar/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/aicar/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/aicar/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/aicar/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": "2627-69-2",
       "pubchemCid": 17513,
@@ -791,25 +791,25 @@
         {
           "label": "50 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 260,
-          "minTotalMXN": 1300,
+          "unitPriceAtMinMXN": 365,
+          "minTotalMXN": 1825,
           "ladderPerVialMXN": [
-            260,
-            210,
-            200,
-            195
+            365,
+            245,
+            230,
+            220
           ]
         },
         {
           "label": "100 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 300,
-          "minTotalMXN": 1500,
+          "unitPriceAtMinMXN": 420,
+          "minTotalMXN": 2100,
           "ladderPerVialMXN": [
-            300,
-            240,
-            235,
-            225
+            420,
+            280,
+            270,
+            255
           ]
         }
       ],
@@ -820,8 +820,8 @@
       "name": "Vitamina B12",
       "enName": "Vitamin B12 (reference)",
       "url": "https://www.limitlesssupply.mx/producto/vitamina-b12/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/vitamina-b12/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/vitamina-b12/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/vitamin-b12/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/vitamina-b12/#spec-t",
       "line": "Otros",
       "cas": "68-19-9",
       "pubchemCid": 5311498,
@@ -833,13 +833,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 220,
-          "minTotalMXN": 1100,
+          "unitPriceAtMinMXN": 310,
+          "minTotalMXN": 1550,
           "ladderPerVialMXN": [
-            220,
-            180,
-            175,
-            170
+            310,
+            210,
+            200,
+            190
           ]
         }
       ],
@@ -851,7 +851,7 @@
       "enName": "B7-33",
       "url": "https://www.limitlesssupply.mx/producto/b7-33/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/b7-33/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/b7-33/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/b7-33/#spec-t",
       "line": "Pentadecapéptidos y timosinas",
       "cas": "1818415-56-3",
       "pubchemCid": null,
@@ -863,25 +863,25 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 340,
-          "minTotalMXN": 1700,
+          "unitPriceAtMinMXN": 475,
+          "minTotalMXN": 2375,
           "ladderPerVialMXN": [
-            340,
-            270,
-            265,
-            255
+            475,
+            320,
+            305,
+            285
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 755,
-          "minTotalMXN": 3775,
+          "unitPriceAtMinMXN": 1065,
+          "minTotalMXN": 5325,
           "ladderPerVialMXN": [
-            755,
-            605,
-            590,
-            570
+            1065,
+            710,
+            675,
+            640
           ]
         }
       ],
@@ -893,7 +893,7 @@
       "enName": "BPC-157 + TB-500",
       "url": "https://www.limitlesssupply.mx/producto/bpc-157-tb-500/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/bpc-157-tb-500/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/bpc-157-tb-500/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/bpc-157-tb-500/#spec-t",
       "line": "Pentadecapéptidos y timosinas",
       "cas": "BPC-157: 137525-51-0",
       "pubchemCid": null,
@@ -905,25 +905,25 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 440,
-          "minTotalMXN": 2200,
+          "unitPriceAtMinMXN": 620,
+          "minTotalMXN": 3100,
           "ladderPerVialMXN": [
-            440,
-            355,
-            345,
-            330
+            620,
+            415,
+            395,
+            375
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 760,
-          "minTotalMXN": 3800,
+          "unitPriceAtMinMXN": 1075,
+          "minTotalMXN": 5375,
           "ladderPerVialMXN": [
-            760,
-            610,
-            590,
-            575
+            1075,
+            715,
+            680,
+            645
           ]
         }
       ],
@@ -935,7 +935,7 @@
       "enName": "GLOW (TB-500 + BPC-157 + GHK-Cu)",
       "url": "https://www.limitlesssupply.mx/producto/glow/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/glow/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/glow/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/glow/#spec-t",
       "line": "Péptidos de cobre y matriz",
       "cas": "BPC-157: 137525-51-0 · GHK-Cu: 89030-95-5",
       "pubchemCid": null,
@@ -947,13 +947,13 @@
         {
           "label": "70 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 745,
-          "minTotalMXN": 3725,
+          "unitPriceAtMinMXN": 1045,
+          "minTotalMXN": 5225,
           "ladderPerVialMXN": [
-            745,
-            595,
-            580,
-            560
+            1045,
+            700,
+            665,
+            630
           ]
         }
       ],
@@ -971,7 +971,7 @@
       "enName": "BPC-157",
       "url": "https://www.limitlesssupply.mx/producto/bpc-157/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/bpc-157/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/bpc-157/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/bpc-157/#spec-t",
       "line": "Pentadecapéptidos y timosinas",
       "cas": "137525-51-0",
       "pubchemCid": 9941957,
@@ -983,37 +983,37 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 265,
-          "minTotalMXN": 1325,
+          "unitPriceAtMinMXN": 370,
+          "minTotalMXN": 1850,
           "ladderPerVialMXN": [
-            265,
-            210,
-            205,
-            200
+            370,
+            250,
+            235,
+            225
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 295,
-          "minTotalMXN": 1475,
+          "unitPriceAtMinMXN": 415,
+          "minTotalMXN": 2075,
           "ladderPerVialMXN": [
-            295,
-            235,
-            230,
-            225
+            415,
+            280,
+            265,
+            250
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 340,
-          "minTotalMXN": 1700,
+          "unitPriceAtMinMXN": 480,
+          "minTotalMXN": 2400,
           "ladderPerVialMXN": [
-            340,
-            275,
-            265,
-            260
+            480,
+            320,
+            305,
+            290
           ]
         }
       ],
@@ -1031,7 +1031,7 @@
       "enName": "Bronchogen",
       "url": "https://www.limitlesssupply.mx/producto/bronchogen/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/bronchogen/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/bronchogen/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/bronchogen/#spec-t",
       "line": "Bioreguladores",
       "cas": null,
       "pubchemCid": null,
@@ -1043,13 +1043,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 395,
-          "minTotalMXN": 1975,
+          "unitPriceAtMinMXN": 555,
+          "minTotalMXN": 2775,
           "ladderPerVialMXN": [
-            395,
-            315,
-            305,
-            300
+            555,
+            370,
+            355,
+            335
           ]
         }
       ],
@@ -1061,7 +1061,7 @@
       "enName": "TB-500 (Thymosin Beta-4 fragment)",
       "url": "https://www.limitlesssupply.mx/producto/tb-500/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/tb-500/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/tb-500/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/tb-500/#spec-t",
       "line": "Pentadecapéptidos y timosinas",
       "cas": null,
       "pubchemCid": null,
@@ -1073,37 +1073,37 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 325,
-          "minTotalMXN": 1625,
+          "unitPriceAtMinMXN": 460,
+          "minTotalMXN": 2300,
           "ladderPerVialMXN": [
-            325,
-            260,
-            255,
-            245
+            460,
+            305,
+            290,
+            275
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 440,
-          "minTotalMXN": 2200,
+          "unitPriceAtMinMXN": 615,
+          "minTotalMXN": 3075,
           "ladderPerVialMXN": [
-            440,
-            350,
-            340,
-            330
+            615,
+            410,
+            390,
+            370
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 640,
-          "minTotalMXN": 3200,
+          "unitPriceAtMinMXN": 900,
+          "minTotalMXN": 4500,
           "ladderPerVialMXN": [
-            640,
-            510,
-            495,
-            480
+            900,
+            600,
+            570,
+            540
           ]
         }
       ],
@@ -1115,7 +1115,7 @@
       "enName": "Cardiogen",
       "url": "https://www.limitlesssupply.mx/producto/cardiogen/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/cardiogen/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cardiogen/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cardiogen/#spec-t",
       "line": "Bioreguladores",
       "cas": null,
       "pubchemCid": null,
@@ -1127,13 +1127,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 455,
-          "minTotalMXN": 2275,
+          "unitPriceAtMinMXN": 640,
+          "minTotalMXN": 3200,
           "ladderPerVialMXN": [
-            455,
-            365,
-            355,
-            345
+            640,
+            430,
+            405,
+            385
           ]
         }
       ],
@@ -1145,7 +1145,7 @@
       "enName": "Cartalax",
       "url": "https://www.limitlesssupply.mx/producto/cartalax/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/cartalax/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cartalax/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cartalax/#spec-t",
       "line": "Bioreguladores",
       "cas": null,
       "pubchemCid": null,
@@ -1157,13 +1157,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 395,
-          "minTotalMXN": 1975,
+          "unitPriceAtMinMXN": 555,
+          "minTotalMXN": 2775,
           "ladderPerVialMXN": [
-            395,
-            315,
-            305,
-            300
+            555,
+            370,
+            355,
+            335
           ]
         }
       ],
@@ -1175,7 +1175,7 @@
       "enName": "Cerebrolysin (reference)",
       "url": "https://www.limitlesssupply.mx/producto/cerebrolysin/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/cerebrolysin/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cerebrolysin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cerebrolysin/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": "12656-61-0",
       "pubchemCid": null,
@@ -1187,13 +1187,13 @@
         {
           "label": "60 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 275,
-          "minTotalMXN": 1375,
+          "unitPriceAtMinMXN": 385,
+          "minTotalMXN": 1925,
           "ladderPerVialMXN": [
-            275,
-            220,
-            215,
-            205
+            385,
+            260,
+            245,
+            230
           ]
         }
       ],
@@ -1204,8 +1204,8 @@
       "name": "CJC-1295 con DAC",
       "enName": "CJC-1295 with DAC",
       "url": "https://www.limitlesssupply.mx/producto/cjc-1295-con-dac/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/cjc-1295-con-dac/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cjc-1295-con-dac/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/cjc-1295-with-dac/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cjc-1295-con-dac/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "446262-90-4",
       "pubchemCid": 91971820,
@@ -1217,37 +1217,37 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 495,
-          "minTotalMXN": 2475,
+          "unitPriceAtMinMXN": 695,
+          "minTotalMXN": 3475,
           "ladderPerVialMXN": [
-            495,
-            395,
-            385,
-            370
+            695,
+            465,
+            440,
+            415
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 590,
-          "minTotalMXN": 2950,
+          "unitPriceAtMinMXN": 830,
+          "minTotalMXN": 4150,
           "ladderPerVialMXN": [
-            590,
-            470,
-            460,
-            445
+            830,
+            555,
+            525,
+            500
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 790,
-          "minTotalMXN": 3950,
+          "unitPriceAtMinMXN": 1115,
+          "minTotalMXN": 5575,
           "ladderPerVialMXN": [
-            790,
-            635,
-            615,
-            595
+            1115,
+            745,
+            705,
+            670
           ]
         }
       ],
@@ -1258,8 +1258,8 @@
       "name": "CJC-1295 sin DAC",
       "enName": "CJC-1295 without DAC",
       "url": "https://www.limitlesssupply.mx/producto/cjc-1295-sin-dac/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/cjc-1295-sin-dac/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cjc-1295-sin-dac/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/cjc-1295-no-dac/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cjc-1295-sin-dac/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "863288-34-0",
       "pubchemCid": 56841945,
@@ -1271,37 +1271,37 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 300,
-          "minTotalMXN": 1500,
+          "unitPriceAtMinMXN": 425,
+          "minTotalMXN": 2125,
           "ladderPerVialMXN": [
-            300,
-            240,
-            235,
-            230
+            425,
+            285,
+            270,
+            255
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 375,
-          "minTotalMXN": 1875,
+          "unitPriceAtMinMXN": 530,
+          "minTotalMXN": 2650,
           "ladderPerVialMXN": [
-            375,
-            300,
-            290,
-            285
+            530,
+            355,
+            335,
+            320
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 560,
-          "minTotalMXN": 2800,
+          "unitPriceAtMinMXN": 785,
+          "minTotalMXN": 3925,
           "ladderPerVialMXN": [
-            560,
-            445,
-            435,
-            420
+            785,
+            525,
+            500,
+            470
           ]
         }
       ],
@@ -1312,8 +1312,8 @@
       "name": "CJC-1295 sin DAC + Ipamorelina (mezcla)",
       "enName": "CJC-1295 without DAC + Ipamorelin",
       "url": "https://www.limitlesssupply.mx/producto/cjc-1295-sin-dac-ipamorelina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/cjc-1295-sin-dac-ipamorelina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cjc-1295-sin-dac-ipamorelina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/cjc-1295-no-dac-ipamorelin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cjc-1295-sin-dac-ipamorelina/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": null,
       "pubchemCid": null,
@@ -1325,13 +1325,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 375,
-          "minTotalMXN": 1875,
+          "unitPriceAtMinMXN": 525,
+          "minTotalMXN": 2625,
           "ladderPerVialMXN": [
-            375,
-            300,
-            290,
-            280
+            525,
+            350,
+            335,
+            315
           ]
         }
       ],
@@ -1348,8 +1348,8 @@
       "name": "Cagrilintida",
       "enName": "Cagrilintide",
       "url": "https://www.limitlesssupply.mx/producto/cagrilintida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/cagrilintida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cagrilintida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/cagrilintide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cagrilintida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "1415456-99-3",
       "pubchemCid": 171397054,
@@ -1361,25 +1361,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 435,
-          "minTotalMXN": 2175,
+          "unitPriceAtMinMXN": 610,
+          "minTotalMXN": 3050,
           "ladderPerVialMXN": [
-            435,
-            350,
-            340,
-            330
+            610,
+            410,
+            390,
+            370
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 655,
-          "minTotalMXN": 3275,
+          "unitPriceAtMinMXN": 925,
+          "minTotalMXN": 4625,
           "ladderPerVialMXN": [
-            655,
-            525,
-            510,
-            495
+            925,
+            615,
+            585,
+            555
           ]
         }
       ],
@@ -1391,7 +1391,7 @@
       "enName": "Cortagen",
       "url": "https://www.limitlesssupply.mx/producto/cortagen/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/cortagen/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cortagen/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cortagen/#spec-t",
       "line": "Bioreguladores",
       "cas": null,
       "pubchemCid": null,
@@ -1403,13 +1403,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 355,
-          "minTotalMXN": 1775,
+          "unitPriceAtMinMXN": 500,
+          "minTotalMXN": 2500,
           "ladderPerVialMXN": [
-            355,
-            285,
-            275,
-            270
+            500,
+            335,
+            320,
+            300
           ]
         }
       ],
@@ -1421,7 +1421,7 @@
       "enName": "Crystagen",
       "url": "https://www.limitlesssupply.mx/producto/crystagen/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/crystagen/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/crystagen/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/crystagen/#spec-t",
       "line": "Bioreguladores",
       "cas": null,
       "pubchemCid": null,
@@ -1433,13 +1433,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 355,
-          "minTotalMXN": 1775,
+          "unitPriceAtMinMXN": 500,
+          "minTotalMXN": 2500,
           "ladderPerVialMXN": [
-            355,
-            285,
-            275,
-            270
+            500,
+            335,
+            320,
+            300
           ]
         }
       ],
@@ -1450,8 +1450,8 @@
       "name": "Cagrilintida + Semaglutida",
       "enName": "Cagrilintide + Semaglutide",
       "url": "https://www.limitlesssupply.mx/producto/cagrilintida-semaglutida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/cagrilintida-semaglutida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/cagrilintida-semaglutida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/cagrilintide-semaglutide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/cagrilintida-semaglutida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": null,
       "pubchemCid": null,
@@ -1463,37 +1463,37 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 350,
-          "minTotalMXN": 1750,
+          "unitPriceAtMinMXN": 495,
+          "minTotalMXN": 2475,
           "ladderPerVialMXN": [
-            350,
-            280,
-            275,
-            265
+            495,
+            330,
+            315,
+            300
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 510,
-          "minTotalMXN": 2550,
+          "unitPriceAtMinMXN": 720,
+          "minTotalMXN": 3600,
           "ladderPerVialMXN": [
-            510,
-            410,
-            400,
-            385
+            720,
+            480,
+            455,
+            435
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 790,
-          "minTotalMXN": 3950,
+          "unitPriceAtMinMXN": 1115,
+          "minTotalMXN": 5575,
           "ladderPerVialMXN": [
-            790,
-            635,
-            615,
-            595
+            1115,
+            745,
+            705,
+            670
           ]
         }
       ],
@@ -1505,7 +1505,7 @@
       "enName": "GHK-Cu",
       "url": "https://www.limitlesssupply.mx/producto/ghk-cu/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/ghk-cu/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/ghk-cu/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/ghk-cu/#spec-t",
       "line": "Péptidos de cobre y matriz",
       "cas": "89030-95-5",
       "pubchemCid": 71587328,
@@ -1517,25 +1517,25 @@
         {
           "label": "50 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 270,
-          "minTotalMXN": 1350,
+          "unitPriceAtMinMXN": 375,
+          "minTotalMXN": 1875,
           "ladderPerVialMXN": [
-            270,
-            215,
-            210,
-            200
+            375,
+            250,
+            240,
+            225
           ]
         },
         {
           "label": "100 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 280,
-          "minTotalMXN": 1400,
+          "unitPriceAtMinMXN": 395,
+          "minTotalMXN": 1975,
           "ladderPerVialMXN": [
-            280,
-            225,
-            220,
-            210
+            395,
+            265,
+            250,
+            235
           ]
         }
       ],
@@ -1553,7 +1553,7 @@
       "enName": "Dihexa",
       "url": "https://www.limitlesssupply.mx/producto/dihexa/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/dihexa/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/dihexa/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/dihexa/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": "1401708-83-5",
       "pubchemCid": 129010513,
@@ -1565,25 +1565,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 270,
-          "minTotalMXN": 1350,
+          "unitPriceAtMinMXN": 380,
+          "minTotalMXN": 1900,
           "ladderPerVialMXN": [
-            270,
-            215,
-            210,
-            205
+            380,
+            255,
+            240,
+            230
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 345,
-          "minTotalMXN": 1725,
+          "unitPriceAtMinMXN": 480,
+          "minTotalMXN": 2400,
           "ladderPerVialMXN": [
-            345,
-            275,
-            265,
-            260
+            480,
+            320,
+            305,
+            290
           ]
         }
       ],
@@ -1594,8 +1594,8 @@
       "name": "Dermorfina",
       "enName": "Dermorphin",
       "url": "https://www.limitlesssupply.mx/producto/dermorfina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/dermorfina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/dermorfina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/dermorphin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/dermorfina/#spec-t",
       "line": "Otros",
       "cas": "77614-16-5",
       "pubchemCid": 5485199,
@@ -1607,13 +1607,13 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 290,
-          "minTotalMXN": 1450,
+          "unitPriceAtMinMXN": 405,
+          "minTotalMXN": 2025,
           "ladderPerVialMXN": [
-            290,
-            230,
-            225,
-            220
+            405,
+            270,
+            260,
+            245
           ]
         }
       ],
@@ -1625,7 +1625,7 @@
       "enName": "DSIP (Delta Sleep-Inducing Peptide)",
       "url": "https://www.limitlesssupply.mx/producto/dsip/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/dsip/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/dsip/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/dsip/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": "62568-57-4",
       "pubchemCid": 68816,
@@ -1637,25 +1637,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 265,
-          "minTotalMXN": 1325,
+          "unitPriceAtMinMXN": 370,
+          "minTotalMXN": 1850,
           "ladderPerVialMXN": [
-            265,
-            210,
-            205,
-            200
+            370,
+            250,
+            235,
+            225
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 335,
-          "minTotalMXN": 1675,
+          "unitPriceAtMinMXN": 470,
+          "minTotalMXN": 2350,
           "ladderPerVialMXN": [
-            335,
-            270,
-            260,
-            255
+            470,
+            315,
+            300,
+            285
           ]
         }
       ],
@@ -1666,8 +1666,8 @@
       "name": "Dulaglutida",
       "enName": "Dulaglutide",
       "url": "https://www.limitlesssupply.mx/producto/dulaglutida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/dulaglutida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/dulaglutida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/dulaglutide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/dulaglutida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "923950-08-7",
       "pubchemCid": null,
@@ -1679,25 +1679,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 575,
-          "minTotalMXN": 2875,
+          "unitPriceAtMinMXN": 810,
+          "minTotalMXN": 4050,
           "ladderPerVialMXN": [
-            575,
-            460,
-            450,
-            435
+            810,
+            540,
+            515,
+            485
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 945,
-          "minTotalMXN": 4725,
+          "unitPriceAtMinMXN": 1335,
+          "minTotalMXN": 6675,
           "ladderPerVialMXN": [
-            945,
-            760,
-            735,
-            715
+            1335,
+            890,
+            845,
+            800
           ]
         }
       ],
@@ -1709,7 +1709,7 @@
       "enName": "EPO (Erythropoietin)",
       "url": "https://www.limitlesssupply.mx/producto/epo/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/epo/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/epo/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/epo/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": "113427-24-0",
       "pubchemCid": null,
@@ -1721,13 +1721,13 @@
         {
           "label": "3000 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 290,
-          "minTotalMXN": 1450,
+          "unitPriceAtMinMXN": 410,
+          "minTotalMXN": 2050,
           "ladderPerVialMXN": [
-            290,
-            235,
-            225,
-            220
+            410,
+            275,
+            260,
+            245
           ]
         }
       ],
@@ -1739,7 +1739,7 @@
       "enName": "Epitalon",
       "url": "https://www.limitlesssupply.mx/producto/epitalon/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/epitalon/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/epitalon/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/epitalon/#spec-t",
       "line": "Péptidos mitocondriales y NAD+",
       "cas": "307297-39-8",
       "pubchemCid": 219042,
@@ -1751,25 +1751,25 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 325,
-          "minTotalMXN": 1625,
+          "unitPriceAtMinMXN": 455,
+          "minTotalMXN": 2275,
           "ladderPerVialMXN": [
-            325,
-            260,
-            250,
-            245
+            455,
+            305,
+            290,
+            275
           ]
         },
         {
           "label": "50 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 630,
-          "minTotalMXN": 3150,
+          "unitPriceAtMinMXN": 885,
+          "minTotalMXN": 4425,
           "ladderPerVialMXN": [
-            630,
-            505,
-            490,
-            475
+            885,
+            590,
+            560,
+            530
           ]
         }
       ],
@@ -1781,7 +1781,7 @@
       "enName": "FOXO4-DRI",
       "url": "https://www.limitlesssupply.mx/producto/foxo4-dri/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/foxo4-dri/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/foxo4-dri/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/foxo4-dri/#spec-t",
       "line": "Péptidos mitocondriales y NAD+",
       "cas": "2460055-10-9",
       "pubchemCid": null,
@@ -1793,25 +1793,25 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 410,
-          "minTotalMXN": 2050,
+          "unitPriceAtMinMXN": 580,
+          "minTotalMXN": 2900,
           "ladderPerVialMXN": [
-            410,
-            330,
-            320,
-            310
+            580,
+            385,
+            370,
+            350
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 750,
-          "minTotalMXN": 3750,
+          "unitPriceAtMinMXN": 1055,
+          "minTotalMXN": 5275,
           "ladderPerVialMXN": [
-            750,
-            600,
-            580,
-            565
+            1055,
+            705,
+            670,
+            635
           ]
         }
       ],
@@ -1823,7 +1823,7 @@
       "enName": "FOXO4",
       "url": "https://www.limitlesssupply.mx/producto/foxo4/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/foxo4/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/foxo4/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/foxo4/#spec-t",
       "line": "Péptidos mitocondriales y NAD+",
       "cas": null,
       "pubchemCid": null,
@@ -1835,13 +1835,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 285,
-          "minTotalMXN": 1425,
+          "unitPriceAtMinMXN": 405,
+          "minTotalMXN": 2025,
           "ladderPerVialMXN": [
-            285,
-            230,
-            225,
-            215
+            405,
+            270,
+            255,
+            245
           ]
         }
       ],
@@ -1853,7 +1853,7 @@
       "enName": "MGF",
       "url": "https://www.limitlesssupply.mx/producto/mgf/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/mgf/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/mgf/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/mgf/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": null,
       "pubchemCid": null,
@@ -1865,13 +1865,13 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 250,
-          "minTotalMXN": 1250,
+          "unitPriceAtMinMXN": 350,
+          "minTotalMXN": 1750,
           "ladderPerVialMXN": [
-            250,
-            200,
-            195,
-            190
+            350,
+            235,
+            225,
+            210
           ]
         }
       ],
@@ -1883,7 +1883,7 @@
       "enName": "PEG-MGF",
       "url": "https://www.limitlesssupply.mx/producto/peg-mgf/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/peg-mgf/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/peg-mgf/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/peg-mgf/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": null,
       "pubchemCid": null,
@@ -1895,13 +1895,13 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 360,
-          "minTotalMXN": 1800,
+          "unitPriceAtMinMXN": 505,
+          "minTotalMXN": 2525,
           "ladderPerVialMXN": [
-            360,
-            290,
-            280,
-            270
+            505,
+            340,
+            320,
+            305
           ]
         }
       ],
@@ -1912,8 +1912,8 @@
       "name": "Folistatina FST-1",
       "enName": "Follistatin FST-1",
       "url": "https://www.limitlesssupply.mx/producto/folistatina-fst-1/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/folistatina-fst-1/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/folistatina-fst-1/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/follistatin-fst-1/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/folistatina-fst-1/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": null,
       "pubchemCid": null,
@@ -1925,13 +1925,13 @@
         {
           "label": "1 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 880,
-          "minTotalMXN": 4400,
+          "unitPriceAtMinMXN": 1235,
+          "minTotalMXN": 6175,
           "ladderPerVialMXN": [
-            880,
-            705,
-            680,
-            660
+            1235,
+            825,
+            785,
+            745
           ]
         }
       ],
@@ -1942,8 +1942,8 @@
       "name": "Folistatina 344 (línea FN1)",
       "enName": "Follistatin 344 (FN1 line)",
       "url": "https://www.limitlesssupply.mx/producto/folistatina-344/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/folistatina-344/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/folistatina-344/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/follistatin-344/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/folistatina-344/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": null,
       "pubchemCid": null,
@@ -1955,13 +1955,13 @@
         {
           "label": "1 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 290,
-          "minTotalMXN": 1450,
+          "unitPriceAtMinMXN": 410,
+          "minTotalMXN": 2050,
           "ladderPerVialMXN": [
-            290,
-            235,
-            225,
-            220
+            410,
+            275,
+            260,
+            245
           ]
         }
       ],
@@ -1972,8 +1972,8 @@
       "name": "HGH Fragmento 176-191",
       "enName": "HGH Fragment 176-191",
       "url": "https://www.limitlesssupply.mx/producto/hgh-fragmento-176-191/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/hgh-fragmento-176-191/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/hgh-fragmento-176-191/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/hgh-fragment-176-191/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/hgh-fragmento-176-191/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": null,
       "pubchemCid": null,
@@ -1985,73 +1985,73 @@
         {
           "label": "1 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 225,
-          "minTotalMXN": 1125,
+          "unitPriceAtMinMXN": 315,
+          "minTotalMXN": 1575,
           "ladderPerVialMXN": [
-            225,
-            180,
-            175,
-            170
+            315,
+            210,
+            200,
+            190
           ]
         },
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 265,
-          "minTotalMXN": 1325,
+          "unitPriceAtMinMXN": 370,
+          "minTotalMXN": 1850,
           "ladderPerVialMXN": [
-            265,
-            210,
-            205,
-            200
+            370,
+            250,
+            235,
+            225
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 335,
-          "minTotalMXN": 1675,
+          "unitPriceAtMinMXN": 470,
+          "minTotalMXN": 2350,
           "ladderPerVialMXN": [
-            335,
-            265,
-            260,
-            250
+            470,
+            315,
+            295,
+            280
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 435,
-          "minTotalMXN": 2175,
+          "unitPriceAtMinMXN": 615,
+          "minTotalMXN": 3075,
           "ladderPerVialMXN": [
-            435,
-            350,
-            340,
-            330
+            615,
+            410,
+            390,
+            370
           ]
         },
         {
           "label": "12 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 465,
-          "minTotalMXN": 2325,
+          "unitPriceAtMinMXN": 650,
+          "minTotalMXN": 3250,
           "ladderPerVialMXN": [
-            465,
-            370,
-            360,
-            350
+            650,
+            435,
+            415,
+            390
           ]
         },
         {
           "label": "15 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 600,
-          "minTotalMXN": 3000,
+          "unitPriceAtMinMXN": 845,
+          "minTotalMXN": 4225,
           "ladderPerVialMXN": [
-            600,
-            480,
-            470,
-            455
+            845,
+            565,
+            535,
+            510
           ]
         }
       ],
@@ -2063,7 +2063,7 @@
       "enName": "GHRP-2",
       "url": "https://www.limitlesssupply.mx/producto/ghrp-2/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/ghrp-2/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/ghrp-2/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/ghrp-2/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "158861-67-7",
       "pubchemCid": 6918245,
@@ -2075,25 +2075,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 230,
-          "minTotalMXN": 1150,
+          "unitPriceAtMinMXN": 325,
+          "minTotalMXN": 1625,
           "ladderPerVialMXN": [
-            230,
-            185,
-            180,
-            175
+            325,
+            215,
+            205,
+            195
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 245,
-          "minTotalMXN": 1225,
+          "unitPriceAtMinMXN": 345,
+          "minTotalMXN": 1725,
           "ladderPerVialMXN": [
-            245,
-            200,
-            190,
-            185
+            345,
+            230,
+            220,
+            210
           ]
         }
       ],
@@ -2105,7 +2105,7 @@
       "enName": "HCG (Chorionic Gonadotropin)",
       "url": "https://www.limitlesssupply.mx/producto/hcg/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/hcg/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/hcg/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/hcg/#spec-t",
       "line": "Melanocortinas y péptidos gonadales",
       "cas": "9002-61-3",
       "pubchemCid": null,
@@ -2117,49 +2117,49 @@
         {
           "label": "1000 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 220,
-          "minTotalMXN": 1100,
+          "unitPriceAtMinMXN": 310,
+          "minTotalMXN": 1550,
           "ladderPerVialMXN": [
-            220,
-            180,
-            175,
-            170
+            310,
+            210,
+            200,
+            190
           ]
         },
         {
           "label": "2000 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 245,
-          "minTotalMXN": 1225,
+          "unitPriceAtMinMXN": 340,
+          "minTotalMXN": 1700,
           "ladderPerVialMXN": [
-            245,
-            195,
-            190,
-            185
+            340,
+            230,
+            220,
+            205
           ]
         },
         {
           "label": "5000 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 315,
-          "minTotalMXN": 1575,
+          "unitPriceAtMinMXN": 445,
+          "minTotalMXN": 2225,
           "ladderPerVialMXN": [
-            315,
-            255,
-            245,
-            240
+            445,
+            300,
+            285,
+            270
           ]
         },
         {
           "label": "10000 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 410,
-          "minTotalMXN": 2050,
+          "unitPriceAtMinMXN": 580,
+          "minTotalMXN": 2900,
           "ladderPerVialMXN": [
-            410,
-            330,
-            320,
-            310
+            580,
+            385,
+            370,
+            350
           ]
         }
       ],
@@ -2171,7 +2171,7 @@
       "enName": "GHRP-6",
       "url": "https://www.limitlesssupply.mx/producto/ghrp-6/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/ghrp-6/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/ghrp-6/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/ghrp-6/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "87616-84-0",
       "pubchemCid": 9919153,
@@ -2183,25 +2183,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 235,
-          "minTotalMXN": 1175,
+          "unitPriceAtMinMXN": 335,
+          "minTotalMXN": 1675,
           "ladderPerVialMXN": [
-            235,
-            190,
-            185,
-            180
+            335,
+            225,
+            210,
+            200
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 255,
-          "minTotalMXN": 1275,
+          "unitPriceAtMinMXN": 360,
+          "minTotalMXN": 1800,
           "ladderPerVialMXN": [
-            255,
-            205,
-            200,
-            195
+            360,
+            240,
+            230,
+            215
           ]
         }
       ],
@@ -2213,7 +2213,7 @@
       "enName": "HMG",
       "url": "https://www.limitlesssupply.mx/producto/hmg/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/hmg/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/hmg/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/hmg/#spec-t",
       "line": "Melanocortinas y péptidos gonadales",
       "cas": "61489-71-2",
       "pubchemCid": null,
@@ -2225,13 +2225,13 @@
         {
           "label": "75 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 280,
-          "minTotalMXN": 1400,
+          "unitPriceAtMinMXN": 395,
+          "minTotalMXN": 1975,
           "ladderPerVialMXN": [
-            280,
-            225,
-            220,
-            210
+            395,
+            265,
+            250,
+            235
           ]
         }
       ],
@@ -2242,8 +2242,8 @@
       "name": "Gonadorelina",
       "enName": "Gonadorelin",
       "url": "https://www.limitlesssupply.mx/producto/gonadorelina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/gonadorelina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/gonadorelina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/gonadorelin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/gonadorelina/#spec-t",
       "line": "Melanocortinas y péptidos gonadales",
       "cas": "33515-09-2",
       "pubchemCid": 638793,
@@ -2255,25 +2255,25 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 275,
-          "minTotalMXN": 1375,
+          "unitPriceAtMinMXN": 390,
+          "minTotalMXN": 1950,
           "ladderPerVialMXN": [
-            275,
-            220,
-            215,
-            210
+            390,
+            260,
+            250,
+            235
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 250,
-          "minTotalMXN": 1250,
+          "unitPriceAtMinMXN": 350,
+          "minTotalMXN": 1750,
           "ladderPerVialMXN": [
-            250,
-            200,
-            195,
-            185
+            350,
+            235,
+            220,
+            210
           ]
         }
       ],
@@ -2284,8 +2284,8 @@
       "name": "Glutatión",
       "enName": "Glutathione",
       "url": "https://www.limitlesssupply.mx/producto/glutation/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/glutation/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/glutation/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/glutathione/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/glutation/#spec-t",
       "line": "Péptidos de cobre y matriz",
       "cas": "70-18-8",
       "pubchemCid": 124886,
@@ -2297,25 +2297,25 @@
         {
           "label": "600 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 230,
-          "minTotalMXN": 1150,
+          "unitPriceAtMinMXN": 325,
+          "minTotalMXN": 1625,
           "ladderPerVialMXN": [
-            230,
-            185,
-            180,
-            175
+            325,
+            215,
+            205,
+            195
           ]
         },
         {
           "label": "1500 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 240,
-          "minTotalMXN": 1200,
+          "unitPriceAtMinMXN": 335,
+          "minTotalMXN": 1675,
           "ladderPerVialMXN": [
-            240,
-            195,
-            185,
-            180
+            335,
+            225,
+            215,
+            205
           ]
         }
       ],
@@ -2327,7 +2327,7 @@
       "enName": "HGH 191AA",
       "url": "https://www.limitlesssupply.mx/producto/hgh-191aa/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/hgh-191aa/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/hgh-191aa/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/hgh-191aa/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "12629-01-5",
       "pubchemCid": null,
@@ -2339,61 +2339,61 @@
         {
           "label": "10 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 260,
-          "minTotalMXN": 1300,
+          "unitPriceAtMinMXN": 370,
+          "minTotalMXN": 1850,
           "ladderPerVialMXN": [
-            260,
-            210,
-            205,
-            200
+            370,
+            245,
+            235,
+            220
           ]
         },
         {
           "label": "12 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 295,
-          "minTotalMXN": 1475,
+          "unitPriceAtMinMXN": 410,
+          "minTotalMXN": 2050,
           "ladderPerVialMXN": [
-            295,
-            235,
-            230,
-            220
+            410,
+            275,
+            260,
+            250
           ]
         },
         {
           "label": "15 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 335,
-          "minTotalMXN": 1675,
+          "unitPriceAtMinMXN": 470,
+          "minTotalMXN": 2350,
           "ladderPerVialMXN": [
-            335,
-            270,
-            260,
-            255
+            470,
+            315,
+            300,
+            285
           ]
         },
         {
           "label": "24 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 400,
-          "minTotalMXN": 2000,
+          "unitPriceAtMinMXN": 560,
+          "minTotalMXN": 2800,
           "ladderPerVialMXN": [
-            400,
-            320,
-            310,
-            300
+            560,
+            375,
+            355,
+            335
           ]
         },
         {
           "label": "36 UI",
           "minQty": 5,
-          "unitPriceAtMinMXN": 470,
-          "minTotalMXN": 2350,
+          "unitPriceAtMinMXN": 665,
+          "minTotalMXN": 3325,
           "ladderPerVialMXN": [
-            470,
-            380,
-            365,
-            355
+            665,
+            445,
+            420,
+            400
           ]
         }
       ],
@@ -2404,8 +2404,8 @@
       "name": "Humanina",
       "enName": "Humanin",
       "url": "https://www.limitlesssupply.mx/producto/humanina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/humanina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/humanina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/humanin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/humanina/#spec-t",
       "line": "Péptidos mitocondriales y NAD+",
       "cas": "330936-69-1",
       "pubchemCid": null,
@@ -2417,13 +2417,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 600,
-          "minTotalMXN": 3000,
+          "unitPriceAtMinMXN": 845,
+          "minTotalMXN": 4225,
           "ladderPerVialMXN": [
-            600,
-            480,
-            470,
-            455
+            845,
+            565,
+            535,
+            510
           ]
         }
       ],
@@ -2434,8 +2434,8 @@
       "name": "Hexarelina",
       "enName": "Hexarelin",
       "url": "https://www.limitlesssupply.mx/producto/hexarelina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/hexarelina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/hexarelina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/hexarelin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/hexarelina/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "140703-51-1",
       "pubchemCid": 6918297,
@@ -2447,25 +2447,25 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 255,
-          "minTotalMXN": 1275,
+          "unitPriceAtMinMXN": 360,
+          "minTotalMXN": 1800,
           "ladderPerVialMXN": [
-            255,
-            205,
-            200,
-            195
+            360,
+            240,
+            230,
+            215
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 325,
-          "minTotalMXN": 1625,
+          "unitPriceAtMinMXN": 460,
+          "minTotalMXN": 2300,
           "ladderPerVialMXN": [
-            325,
-            260,
-            255,
-            245
+            460,
+            305,
+            290,
+            275
           ]
         }
       ],
@@ -2477,7 +2477,7 @@
       "enName": "IGF-1 LR3",
       "url": "https://www.limitlesssupply.mx/producto/igf-1-lr3/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/igf-1-lr3/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/igf-1-lr3/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/igf-1-lr3/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": null,
       "pubchemCid": null,
@@ -2489,25 +2489,25 @@
         {
           "label": "0,1 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 245,
-          "minTotalMXN": 1225,
+          "unitPriceAtMinMXN": 345,
+          "minTotalMXN": 1725,
           "ladderPerVialMXN": [
-            245,
-            200,
-            190,
-            185
+            345,
+            230,
+            220,
+            210
           ]
         },
         {
           "label": "1 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 635,
-          "minTotalMXN": 3175,
+          "unitPriceAtMinMXN": 895,
+          "minTotalMXN": 4475,
           "ladderPerVialMXN": [
-            635,
-            510,
-            495,
-            480
+            895,
+            595,
+            565,
+            540
           ]
         }
       ],
@@ -2519,7 +2519,7 @@
       "enName": "IGF-1 DES",
       "url": "https://www.limitlesssupply.mx/producto/igf-1-des/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/igf-1-des/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/igf-1-des/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/igf-1-des/#spec-t",
       "line": "Factores de crecimiento e IGF-1",
       "cas": null,
       "pubchemCid": null,
@@ -2531,13 +2531,13 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 275,
-          "minTotalMXN": 1375,
+          "unitPriceAtMinMXN": 390,
+          "minTotalMXN": 1950,
           "ladderPerVialMXN": [
-            275,
-            220,
-            215,
-            210
+            390,
+            260,
+            250,
+            235
           ]
         }
       ],
@@ -2548,8 +2548,8 @@
       "name": "Ipamorelina",
       "enName": "Ipamorelin",
       "url": "https://www.limitlesssupply.mx/producto/ipamorelina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/ipamorelina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/ipamorelina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/ipamorelin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/ipamorelina/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "170851-70-4",
       "pubchemCid": 9831659,
@@ -2561,37 +2561,37 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 265,
-          "minTotalMXN": 1325,
+          "unitPriceAtMinMXN": 370,
+          "minTotalMXN": 1850,
           "ladderPerVialMXN": [
-            265,
-            210,
-            205,
-            200
+            370,
+            250,
+            235,
+            225
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 310,
-          "minTotalMXN": 1550,
+          "unitPriceAtMinMXN": 435,
+          "minTotalMXN": 2175,
           "ladderPerVialMXN": [
-            310,
-            250,
-            240,
-            235
+            435,
+            290,
+            280,
+            265
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 355,
-          "minTotalMXN": 1775,
+          "unitPriceAtMinMXN": 500,
+          "minTotalMXN": 2500,
           "ladderPerVialMXN": [
-            355,
-            285,
-            275,
-            265
+            500,
+            335,
+            315,
+            300
           ]
         }
       ],
@@ -2609,7 +2609,7 @@
       "enName": "KLOW",
       "url": "https://www.limitlesssupply.mx/producto/klow/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/klow/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/klow/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/klow/#spec-t",
       "line": "Pentadecapéptidos y timosinas",
       "cas": null,
       "pubchemCid": null,
@@ -2621,13 +2621,13 @@
         {
           "label": "80 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 790,
-          "minTotalMXN": 3950,
+          "unitPriceAtMinMXN": 1110,
+          "minTotalMXN": 5550,
           "ladderPerVialMXN": [
-            790,
-            630,
-            615,
-            595
+            1110,
+            740,
+            705,
+            670
           ]
         }
       ],
@@ -2639,7 +2639,7 @@
       "enName": "KPV",
       "url": "https://www.limitlesssupply.mx/producto/kpv/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/kpv/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/kpv/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/kpv/#spec-t",
       "line": "Péptidos timosínicos y catelicidinas",
       "cas": "67727-97-3",
       "pubchemCid": null,
@@ -2651,25 +2651,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 305,
-          "minTotalMXN": 1525,
+          "unitPriceAtMinMXN": 430,
+          "minTotalMXN": 2150,
           "ladderPerVialMXN": [
-            305,
-            245,
-            235,
-            230
+            430,
+            285,
+            270,
+            260
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 355,
-          "minTotalMXN": 1775,
+          "unitPriceAtMinMXN": 500,
+          "minTotalMXN": 2500,
           "ladderPerVialMXN": [
-            355,
-            285,
-            275,
-            265
+            500,
+            335,
+            315,
+            300
           ]
         }
       ],
@@ -2681,7 +2681,7 @@
       "enName": "Pancragen",
       "url": "https://www.limitlesssupply.mx/producto/pancragen/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/pancragen/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/pancragen/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/pancragen/#spec-t",
       "line": "Bioreguladores",
       "cas": null,
       "pubchemCid": null,
@@ -2693,13 +2693,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 575,
-          "minTotalMXN": 2875,
+          "unitPriceAtMinMXN": 810,
+          "minTotalMXN": 4050,
           "ladderPerVialMXN": [
-            575,
-            460,
-            450,
-            435
+            810,
+            540,
+            515,
+            485
           ]
         }
       ],
@@ -2711,7 +2711,7 @@
       "enName": "Prostamax",
       "url": "https://www.limitlesssupply.mx/producto/prostamax/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/prostamax/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/prostamax/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/prostamax/#spec-t",
       "line": "Bioreguladores",
       "cas": "473578-47-1",
       "pubchemCid": null,
@@ -2723,13 +2723,13 @@
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 725,
-          "minTotalMXN": 3625,
+          "unitPriceAtMinMXN": 1015,
+          "minTotalMXN": 5075,
           "ladderPerVialMXN": [
-            725,
-            580,
-            560,
-            545
+            1015,
+            680,
+            645,
+            610
           ]
         }
       ],
@@ -2740,8 +2740,8 @@
       "name": "Kisspeptina-10",
       "enName": "Kisspeptin-10",
       "url": "https://www.limitlesssupply.mx/producto/kisspeptina-10/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/kisspeptina-10/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/kisspeptina-10/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/kisspeptin-10/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/kisspeptina-10/#spec-t",
       "line": "Melanocortinas y péptidos gonadales",
       "cas": "374675-21-5",
       "pubchemCid": 25240297,
@@ -2753,25 +2753,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 250,
-          "minTotalMXN": 1250,
+          "unitPriceAtMinMXN": 350,
+          "minTotalMXN": 1750,
           "ladderPerVialMXN": [
-            250,
-            200,
-            195,
-            190
+            350,
+            235,
+            225,
+            210
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 310,
-          "minTotalMXN": 1550,
+          "unitPriceAtMinMXN": 435,
+          "minTotalMXN": 2175,
           "ladderPerVialMXN": [
-            310,
-            245,
-            240,
-            230
+            435,
+            290,
+            275,
+            260
           ]
         }
       ],
@@ -2783,7 +2783,7 @@
       "enName": "Lemon Bottle",
       "url": "https://www.limitlesssupply.mx/producto/lemon-bottle/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/lemon-bottle/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/lemon-bottle/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/lemon-bottle/#spec-t",
       "line": "Péptidos de cobre y matriz",
       "cas": null,
       "pubchemCid": null,
@@ -2795,13 +2795,13 @@
         {
           "label": "10 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 320,
-          "minTotalMXN": 1600,
+          "unitPriceAtMinMXN": 450,
+          "minTotalMXN": 2250,
           "ladderPerVialMXN": [
-            320,
-            255,
-            250,
-            240
+            450,
+            300,
+            285,
+            270
           ]
         }
       ],
@@ -2813,7 +2813,7 @@
       "enName": "Lipo-C LC120",
       "url": "https://www.limitlesssupply.mx/producto/lipo-c-lc120/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/lipo-c-lc120/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/lipo-c-lc120/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/lipo-c-lc120/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": null,
       "pubchemCid": null,
@@ -2825,13 +2825,13 @@
         {
           "label": "10 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 255,
-          "minTotalMXN": 1275,
+          "unitPriceAtMinMXN": 360,
+          "minTotalMXN": 1800,
           "ladderPerVialMXN": [
-            255,
-            205,
-            200,
-            195
+            360,
+            240,
+            230,
+            215
           ]
         }
       ],
@@ -2843,7 +2843,7 @@
       "enName": "Lipo-C",
       "url": "https://www.limitlesssupply.mx/producto/lipo-c/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/lipo-c/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/lipo-c/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/lipo-c/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": null,
       "pubchemCid": null,
@@ -2855,13 +2855,13 @@
         {
           "label": "10 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 330,
-          "minTotalMXN": 1650,
+          "unitPriceAtMinMXN": 465,
+          "minTotalMXN": 2325,
           "ladderPerVialMXN": [
-            330,
-            265,
-            255,
-            250
+            465,
+            310,
+            295,
+            280
           ]
         }
       ],
@@ -2873,7 +2873,7 @@
       "enName": "Lipo-C LC526",
       "url": "https://www.limitlesssupply.mx/producto/lipo-c-lc526/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/lipo-c-lc526/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/lipo-c-lc526/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/lipo-c-lc526/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": null,
       "pubchemCid": null,
@@ -2885,13 +2885,13 @@
         {
           "label": "10 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 315,
-          "minTotalMXN": 1575,
+          "unitPriceAtMinMXN": 445,
+          "minTotalMXN": 2225,
           "ladderPerVialMXN": [
-            315,
-            255,
-            245,
-            240
+            445,
+            300,
+            285,
+            270
           ]
         }
       ],
@@ -2902,8 +2902,8 @@
       "name": "L-Carnitina 600",
       "enName": "L-Carnitine 600",
       "url": "https://www.limitlesssupply.mx/producto/l-carnitina-600/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/l-carnitina-600/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/l-carnitina-600/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/l-carnitine-600/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/l-carnitina-600/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "541-15-1",
       "pubchemCid": 10910,
@@ -2915,13 +2915,13 @@
         {
           "label": "10 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 330,
-          "minTotalMXN": 1650,
+          "unitPriceAtMinMXN": 465,
+          "minTotalMXN": 2325,
           "ladderPerVialMXN": [
-            330,
-            265,
-            255,
-            250
+            465,
+            310,
+            295,
+            280
           ]
         }
       ],
@@ -2932,8 +2932,8 @@
       "name": "L-Carnitina 1200",
       "enName": "L-Carnitine 1200",
       "url": "https://www.limitlesssupply.mx/producto/l-carnitina-1200/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/l-carnitina-1200/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/l-carnitina-1200/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/l-carnitine-1200/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/l-carnitina-1200/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "541-15-1",
       "pubchemCid": 10910,
@@ -2945,13 +2945,13 @@
         {
           "label": "10 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 340,
-          "minTotalMXN": 1700,
+          "unitPriceAtMinMXN": 475,
+          "minTotalMXN": 2375,
           "ladderPerVialMXN": [
-            340,
-            270,
-            265,
-            255
+            475,
+            320,
+            305,
+            285
           ]
         }
       ],
@@ -2962,8 +2962,8 @@
       "name": "Liraglutida",
       "enName": "Liraglutide",
       "url": "https://www.limitlesssupply.mx/producto/liraglutida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/liraglutida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/liraglutida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/liraglutide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/liraglutida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "204656-20-2",
       "pubchemCid": 16134956,
@@ -2975,37 +2975,37 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 325,
-          "minTotalMXN": 1625,
+          "unitPriceAtMinMXN": 460,
+          "minTotalMXN": 2300,
           "ladderPerVialMXN": [
-            325,
-            260,
-            255,
-            245
+            460,
+            305,
+            290,
+            275
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 430,
-          "minTotalMXN": 2150,
+          "unitPriceAtMinMXN": 605,
+          "minTotalMXN": 3025,
           "ladderPerVialMXN": [
-            430,
-            345,
-            335,
-            325
+            605,
+            405,
+            385,
+            365
           ]
         },
         {
           "label": "30 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 860,
-          "minTotalMXN": 4300,
+          "unitPriceAtMinMXN": 1210,
+          "minTotalMXN": 6050,
           "ladderPerVialMXN": [
-            860,
-            690,
-            670,
-            650
+            1210,
+            810,
+            770,
+            730
           ]
         }
       ],
@@ -3016,8 +3016,8 @@
       "name": "Mazdutida",
       "enName": "Mazdutide",
       "url": "https://www.limitlesssupply.mx/producto/mazdutida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/mazdutida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/mazdutida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/mazdutide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/mazdutida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "2259884-03-0",
       "pubchemCid": 167312357,
@@ -3029,25 +3029,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 410,
-          "minTotalMXN": 2050,
+          "unitPriceAtMinMXN": 575,
+          "minTotalMXN": 2875,
           "ladderPerVialMXN": [
-            410,
-            325,
-            315,
-            305
+            575,
+            385,
+            365,
+            345
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 820,
-          "minTotalMXN": 4100,
+          "unitPriceAtMinMXN": 1150,
+          "minTotalMXN": 5750,
           "ladderPerVialMXN": [
-            820,
-            655,
-            635,
-            615
+            1150,
+            770,
+            730,
+            690
           ]
         }
       ],
@@ -3059,7 +3059,7 @@
       "enName": "MK-677 (Ibutamoren)",
       "url": "https://www.limitlesssupply.mx/producto/mk-677/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/mk-677/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/mk-677/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/mk-677/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "159634-47-6",
       "pubchemCid": 178024,
@@ -3071,13 +3071,13 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 210,
-          "minTotalMXN": 1050,
+          "unitPriceAtMinMXN": 295,
+          "minTotalMXN": 1475,
           "ladderPerVialMXN": [
-            210,
-            170,
-            165,
-            160
+            295,
+            195,
+            185,
+            175
           ]
         }
       ],
@@ -3089,7 +3089,7 @@
       "enName": "Melanotan II",
       "url": "https://www.limitlesssupply.mx/producto/melanotan-ii/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/melanotan-ii/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/melanotan-ii/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/melanotan-ii/#spec-t",
       "line": "Péptidos de cobre y matriz",
       "cas": "121062-08-6",
       "pubchemCid": 92432,
@@ -3101,13 +3101,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 270,
-          "minTotalMXN": 1350,
+          "unitPriceAtMinMXN": 375,
+          "minTotalMXN": 1875,
           "ladderPerVialMXN": [
-            270,
-            215,
-            210,
-            200
+            375,
+            250,
+            240,
+            225
           ]
         }
       ],
@@ -3119,7 +3119,7 @@
       "enName": "MOTS-c",
       "url": "https://www.limitlesssupply.mx/producto/mots-c/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/mots-c/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/mots-c/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/mots-c/#spec-t",
       "line": "Péptidos mitocondriales y NAD+",
       "cas": "1627580-64-6",
       "pubchemCid": 132644265,
@@ -3131,37 +3131,37 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 305,
-          "minTotalMXN": 1525,
+          "unitPriceAtMinMXN": 430,
+          "minTotalMXN": 2150,
           "ladderPerVialMXN": [
-            305,
-            245,
-            235,
-            230
+            430,
+            285,
+            270,
+            260
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 390,
-          "minTotalMXN": 1950,
+          "unitPriceAtMinMXN": 550,
+          "minTotalMXN": 2750,
           "ladderPerVialMXN": [
-            390,
-            315,
-            305,
-            295
+            550,
+            370,
+            350,
+            330
           ]
         },
         {
           "label": "40 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 570,
-          "minTotalMXN": 2850,
+          "unitPriceAtMinMXN": 805,
+          "minTotalMXN": 4025,
           "ladderPerVialMXN": [
-            570,
-            455,
-            445,
-            430
+            805,
+            535,
+            510,
+            485
           ]
         }
       ],
@@ -3179,7 +3179,7 @@
       "enName": "Melanotan I",
       "url": "https://www.limitlesssupply.mx/producto/melanotan-i/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/melanotan-i/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/melanotan-i/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/melanotan-i/#spec-t",
       "line": "Péptidos de cobre y matriz",
       "cas": "75921-69-6",
       "pubchemCid": null,
@@ -3191,13 +3191,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 265,
-          "minTotalMXN": 1325,
+          "unitPriceAtMinMXN": 370,
+          "minTotalMXN": 1850,
           "ladderPerVialMXN": [
-            265,
-            210,
-            205,
-            200
+            370,
+            250,
+            235,
+            225
           ]
         }
       ],
@@ -3208,8 +3208,8 @@
       "name": "Melatonina",
       "enName": "Melatonin (reference)",
       "url": "https://www.limitlesssupply.mx/producto/melatonina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/melatonina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/melatonina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/melatonin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/melatonina/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": "73-31-4",
       "pubchemCid": 896,
@@ -3221,13 +3221,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 285,
-          "minTotalMXN": 1425,
+          "unitPriceAtMinMXN": 400,
+          "minTotalMXN": 2000,
           "ladderPerVialMXN": [
-            285,
-            230,
-            220,
-            215
+            400,
+            265,
+            255,
+            240
           ]
         }
       ],
@@ -3239,7 +3239,7 @@
       "enName": "Matrixyl (Pal-KTTKS)",
       "url": "https://www.limitlesssupply.mx/producto/matrixyl/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/matrixyl/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/matrixyl/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/matrixyl/#spec-t",
       "line": "Péptidos de cobre y matriz",
       "cas": "214047-00-4",
       "pubchemCid": 11597461,
@@ -3251,13 +3251,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 250,
-          "minTotalMXN": 1250,
+          "unitPriceAtMinMXN": 350,
+          "minTotalMXN": 1750,
           "ladderPerVialMXN": [
-            250,
-            200,
-            195,
-            190
+            350,
+            235,
+            225,
+            210
           ]
         }
       ],
@@ -3269,7 +3269,7 @@
       "enName": "NAD+",
       "url": "https://www.limitlesssupply.mx/producto/nad/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/nad/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/nad/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/nad/#spec-t",
       "line": "Péptidos mitocondriales y NAD+",
       "cas": "53-84-9",
       "pubchemCid": 5892,
@@ -3281,37 +3281,37 @@
         {
           "label": "100 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 260,
-          "minTotalMXN": 1300,
+          "unitPriceAtMinMXN": 370,
+          "minTotalMXN": 1850,
           "ladderPerVialMXN": [
-            260,
-            210,
-            205,
-            200
+            370,
+            245,
+            235,
+            220
           ]
         },
         {
           "label": "500 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 295,
-          "minTotalMXN": 1475,
+          "unitPriceAtMinMXN": 410,
+          "minTotalMXN": 2050,
           "ladderPerVialMXN": [
-            295,
-            235,
-            230,
-            220
+            410,
+            275,
+            260,
+            250
           ]
         },
         {
           "label": "1000 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 315,
-          "minTotalMXN": 1575,
+          "unitPriceAtMinMXN": 445,
+          "minTotalMXN": 2225,
           "ladderPerVialMXN": [
-            315,
-            255,
-            245,
-            240
+            445,
+            300,
+            285,
+            270
           ]
         }
       ],
@@ -3323,7 +3323,7 @@
       "enName": "Snap-8",
       "url": "https://www.limitlesssupply.mx/producto/snap-8/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/snap-8/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/snap-8/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/snap-8/#spec-t",
       "line": "Péptidos de cobre y matriz",
       "cas": "868844-74-0",
       "pubchemCid": null,
@@ -3335,13 +3335,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 235,
-          "minTotalMXN": 1175,
+          "unitPriceAtMinMXN": 330,
+          "minTotalMXN": 1650,
           "ladderPerVialMXN": [
-            235,
-            190,
-            180,
-            175
+            330,
+            220,
+            210,
+            200
           ]
         }
       ],
@@ -3352,8 +3352,8 @@
       "name": "Oxitocina",
       "enName": "Oxytocin",
       "url": "https://www.limitlesssupply.mx/producto/oxitocina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/oxitocina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/oxitocina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/oxytocin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/oxitocina/#spec-t",
       "line": "Melanocortinas y péptidos gonadales",
       "cas": "50-56-6",
       "pubchemCid": 439302,
@@ -3365,25 +3365,25 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 215,
-          "minTotalMXN": 1075,
+          "unitPriceAtMinMXN": 305,
+          "minTotalMXN": 1525,
           "ladderPerVialMXN": [
-            215,
-            175,
-            170,
-            165
+            305,
+            205,
+            195,
+            185
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 250,
-          "minTotalMXN": 1250,
+          "unitPriceAtMinMXN": 350,
+          "minTotalMXN": 1750,
           "ladderPerVialMXN": [
-            250,
-            200,
-            195,
-            190
+            350,
+            235,
+            225,
+            210
           ]
         }
       ],
@@ -3395,7 +3395,7 @@
       "enName": "P21 (P021)",
       "url": "https://www.limitlesssupply.mx/producto/p21/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/p21/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/p21/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/p21/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": null,
       "pubchemCid": null,
@@ -3407,13 +3407,13 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 215,
-          "minTotalMXN": 1075,
+          "unitPriceAtMinMXN": 305,
+          "minTotalMXN": 1525,
           "ladderPerVialMXN": [
-            215,
-            175,
-            170,
-            165
+            305,
+            205,
+            195,
+            185
           ]
         }
       ],
@@ -3425,7 +3425,7 @@
       "enName": "PT-141 (Bremelanotide)",
       "url": "https://www.limitlesssupply.mx/producto/pt-141/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/pt-141/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/pt-141/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/pt-141/#spec-t",
       "line": "Melanocortinas y péptidos gonadales",
       "cas": "189691-06-3",
       "pubchemCid": 9941379,
@@ -3437,13 +3437,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 310,
-          "minTotalMXN": 1550,
+          "unitPriceAtMinMXN": 435,
+          "minTotalMXN": 2175,
           "ladderPerVialMXN": [
-            310,
-            245,
-            240,
-            230
+            435,
+            290,
+            275,
+            260
           ]
         }
       ],
@@ -3455,7 +3455,7 @@
       "enName": "PE-22-28",
       "url": "https://www.limitlesssupply.mx/producto/pe-22-28/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/pe-22-28/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/pe-22-28/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/pe-22-28/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": "1801959-12-5",
       "pubchemCid": null,
@@ -3467,25 +3467,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 260,
-          "minTotalMXN": 1300,
+          "unitPriceAtMinMXN": 365,
+          "minTotalMXN": 1825,
           "ladderPerVialMXN": [
-            260,
-            210,
-            205,
-            195
+            365,
+            245,
+            235,
+            220
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 310,
-          "minTotalMXN": 1550,
+          "unitPriceAtMinMXN": 435,
+          "minTotalMXN": 2175,
           "ladderPerVialMXN": [
-            310,
-            245,
-            240,
-            235
+            435,
+            290,
+            275,
+            260
           ]
         }
       ],
@@ -3497,7 +3497,7 @@
       "enName": "Pinealon",
       "url": "https://www.limitlesssupply.mx/producto/pinealon/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/pinealon/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/pinealon/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/pinealon/#spec-t",
       "line": "Bioreguladores",
       "cas": "175175-23-2",
       "pubchemCid": null,
@@ -3509,37 +3509,37 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 285,
-          "minTotalMXN": 1425,
+          "unitPriceAtMinMXN": 395,
+          "minTotalMXN": 1975,
           "ladderPerVialMXN": [
-            285,
-            225,
-            220,
-            215
+            395,
+            265,
+            250,
+            240
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 345,
-          "minTotalMXN": 1725,
+          "unitPriceAtMinMXN": 480,
+          "minTotalMXN": 2400,
           "ladderPerVialMXN": [
-            345,
-            275,
-            265,
-            260
+            480,
+            320,
+            305,
+            290
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 480,
-          "minTotalMXN": 2400,
+          "unitPriceAtMinMXN": 675,
+          "minTotalMXN": 3375,
           "ladderPerVialMXN": [
-            480,
-            385,
-            375,
-            360
+            675,
+            450,
+            430,
+            405
           ]
         }
       ],
@@ -3551,7 +3551,7 @@
       "enName": "PNC-27",
       "url": "https://www.limitlesssupply.mx/producto/pnc-27/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/pnc-27/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/pnc-27/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/pnc-27/#spec-t",
       "line": "Otros",
       "cas": "1159861-00-3",
       "pubchemCid": null,
@@ -3563,37 +3563,37 @@
         {
           "label": "2 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 335,
-          "minTotalMXN": 1675,
+          "unitPriceAtMinMXN": 470,
+          "minTotalMXN": 2350,
           "ladderPerVialMXN": [
-            335,
-            265,
-            260,
-            250
+            470,
+            315,
+            295,
+            280
           ]
         },
         {
           "label": "5 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 505,
-          "minTotalMXN": 2525,
+          "unitPriceAtMinMXN": 715,
+          "minTotalMXN": 3575,
           "ladderPerVialMXN": [
-            505,
-            405,
-            395,
-            380
+            715,
+            475,
+            455,
+            430
           ]
         },
         {
           "label": "10 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 725,
-          "minTotalMXN": 3625,
+          "unitPriceAtMinMXN": 1015,
+          "minTotalMXN": 5075,
           "ladderPerVialMXN": [
-            725,
-            580,
-            560,
-            545
+            1015,
+            680,
+            645,
+            610
           ]
         }
       ],
@@ -3605,7 +3605,7 @@
       "enName": "ARA-290",
       "url": "https://www.limitlesssupply.mx/producto/ara-290/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/ara-290/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/ara-290/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/ara-290/#spec-t",
       "line": "Pentadecapéptidos y timosinas",
       "cas": "1208243-50-8",
       "pubchemCid": null,
@@ -3617,13 +3617,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 330,
-          "minTotalMXN": 1650,
+          "unitPriceAtMinMXN": 465,
+          "minTotalMXN": 2325,
           "ladderPerVialMXN": [
-            330,
-            265,
-            255,
-            250
+            465,
+            310,
+            295,
+            280
           ]
         }
       ],
@@ -3634,8 +3634,8 @@
       "name": "Retatrutida + Cagrilintida",
       "enName": "Retatrutide + Cagrilintide",
       "url": "https://www.limitlesssupply.mx/producto/retatrutida-cagrilintida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/retatrutida-cagrilintida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/retatrutida-cagrilintida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/retatrutide-cagrilintide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/retatrutida-cagrilintida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": null,
       "pubchemCid": null,
@@ -3647,37 +3647,37 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 535,
-          "minTotalMXN": 2675,
+          "unitPriceAtMinMXN": 750,
+          "minTotalMXN": 3750,
           "ladderPerVialMXN": [
-            535,
-            425,
-            415,
-            400
+            750,
+            500,
+            475,
+            450
           ]
         },
         {
           "label": "15 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 620,
-          "minTotalMXN": 3100,
+          "unitPriceAtMinMXN": 870,
+          "minTotalMXN": 4350,
           "ladderPerVialMXN": [
-            620,
-            495,
-            480,
-            465
+            870,
+            580,
+            555,
+            525
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 790,
-          "minTotalMXN": 3950,
+          "unitPriceAtMinMXN": 1115,
+          "minTotalMXN": 5575,
           "ladderPerVialMXN": [
-            790,
-            635,
-            615,
-            595
+            1115,
+            745,
+            705,
+            670
           ]
         }
       ],
@@ -3689,7 +3689,7 @@
       "enName": "Selank",
       "url": "https://www.limitlesssupply.mx/producto/selank/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/selank/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/selank/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/selank/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": "129954-34-3",
       "pubchemCid": 11765600,
@@ -3701,25 +3701,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 245,
-          "minTotalMXN": 1225,
+          "unitPriceAtMinMXN": 345,
+          "minTotalMXN": 1725,
           "ladderPerVialMXN": [
-            245,
-            200,
-            190,
-            185
+            345,
+            230,
+            220,
+            210
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 280,
-          "minTotalMXN": 1400,
+          "unitPriceAtMinMXN": 395,
+          "minTotalMXN": 1975,
           "ladderPerVialMXN": [
-            280,
-            225,
-            220,
-            210
+            395,
+            265,
+            250,
+            235
           ]
         }
       ],
@@ -3731,7 +3731,7 @@
       "enName": "Semax",
       "url": "https://www.limitlesssupply.mx/producto/semax/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/semax/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/semax/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/semax/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": "80714-61-0",
       "pubchemCid": 122178,
@@ -3743,25 +3743,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 310,
-          "minTotalMXN": 1550,
+          "unitPriceAtMinMXN": 435,
+          "minTotalMXN": 2175,
           "ladderPerVialMXN": [
-            310,
-            245,
-            240,
-            230
+            435,
+            290,
+            275,
+            260
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 365,
-          "minTotalMXN": 1825,
+          "unitPriceAtMinMXN": 510,
+          "minTotalMXN": 2550,
           "ladderPerVialMXN": [
-            365,
-            290,
-            285,
-            275
+            510,
+            340,
+            325,
+            310
           ]
         }
       ],
@@ -3773,7 +3773,7 @@
       "enName": "Semax + Selank (blend)",
       "url": "https://www.limitlesssupply.mx/producto/semax-selank/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/semax-selank/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/semax-selank/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/semax-selank/#spec-t",
       "line": "Heptapéptidos y neuropéptidos",
       "cas": null,
       "pubchemCid": null,
@@ -3785,37 +3785,37 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 395,
-          "minTotalMXN": 1975,
+          "unitPriceAtMinMXN": 555,
+          "minTotalMXN": 2775,
           "ladderPerVialMXN": [
-            395,
-            315,
-            305,
-            295
+            555,
+            370,
+            350,
+            335
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 450,
-          "minTotalMXN": 2250,
+          "unitPriceAtMinMXN": 635,
+          "minTotalMXN": 3175,
           "ladderPerVialMXN": [
-            450,
-            360,
-            350,
-            340
+            635,
+            425,
+            400,
+            380
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 495,
-          "minTotalMXN": 2475,
+          "unitPriceAtMinMXN": 695,
+          "minTotalMXN": 3475,
           "ladderPerVialMXN": [
-            495,
-            395,
-            385,
-            370
+            695,
+            465,
+            440,
+            415
           ]
         }
       ],
@@ -3826,8 +3826,8 @@
       "name": "Semaglutida",
       "enName": "Semaglutide",
       "url": "https://www.limitlesssupply.mx/producto/semaglutida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/semaglutida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/semaglutida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/semaglutide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/semaglutida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "910463-68-2",
       "pubchemCid": 56843331,
@@ -3839,85 +3839,85 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 225,
-          "minTotalMXN": 1125,
+          "unitPriceAtMinMXN": 315,
+          "minTotalMXN": 1575,
           "ladderPerVialMXN": [
-            225,
-            180,
-            175,
-            170
+            315,
+            210,
+            200,
+            190
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 245,
-          "minTotalMXN": 1225,
+          "unitPriceAtMinMXN": 340,
+          "minTotalMXN": 1700,
           "ladderPerVialMXN": [
-            245,
-            195,
-            190,
-            185
+            340,
+            230,
+            215,
+            205
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 270,
-          "minTotalMXN": 1350,
+          "unitPriceAtMinMXN": 380,
+          "minTotalMXN": 1900,
           "ladderPerVialMXN": [
-            270,
-            215,
-            210,
-            205
+            380,
+            255,
+            240,
+            230
           ]
         },
         {
           "label": "15 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 290,
-          "minTotalMXN": 1450,
+          "unitPriceAtMinMXN": 410,
+          "minTotalMXN": 2050,
           "ladderPerVialMXN": [
-            290,
-            235,
-            225,
-            220
+            410,
+            275,
+            260,
+            245
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 310,
-          "minTotalMXN": 1550,
+          "unitPriceAtMinMXN": 440,
+          "minTotalMXN": 2200,
           "ladderPerVialMXN": [
-            310,
-            250,
-            245,
-            235
+            440,
+            295,
+            280,
+            265
           ]
         },
         {
           "label": "30 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 365,
-          "minTotalMXN": 1825,
+          "unitPriceAtMinMXN": 515,
+          "minTotalMXN": 2575,
           "ladderPerVialMXN": [
-            365,
-            295,
-            285,
-            275
+            515,
+            345,
+            330,
+            310
           ]
         },
         {
           "label": "50 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 480,
-          "minTotalMXN": 2400,
+          "unitPriceAtMinMXN": 675,
+          "minTotalMXN": 3375,
           "ladderPerVialMXN": [
-            480,
-            385,
-            375,
-            360
+            675,
+            450,
+            430,
+            405
           ]
         }
       ],
@@ -3928,8 +3928,8 @@
       "name": "Sermorelina",
       "enName": "Sermorelin",
       "url": "https://www.limitlesssupply.mx/producto/sermorelina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/sermorelina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/sermorelina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/sermorelin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/sermorelina/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "86168-78-7",
       "pubchemCid": 16132413,
@@ -3941,25 +3941,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 315,
-          "minTotalMXN": 1575,
+          "unitPriceAtMinMXN": 445,
+          "minTotalMXN": 2225,
           "ladderPerVialMXN": [
-            315,
-            255,
-            245,
-            240
+            445,
+            300,
+            285,
+            270
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 420,
-          "minTotalMXN": 2100,
+          "unitPriceAtMinMXN": 595,
+          "minTotalMXN": 2975,
           "ladderPerVialMXN": [
-            420,
-            340,
-            330,
-            320
+            595,
+            395,
+            375,
+            355
           ]
         }
       ],
@@ -3970,8 +3970,8 @@
       "name": "Sermorelina acetato",
       "enName": "Sermorelin Acetate",
       "url": "https://www.limitlesssupply.mx/producto/sermorelina-acetato/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/sermorelina-acetato/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/sermorelina-acetato/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/sermorelin-acetate/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/sermorelina-acetato/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "86168-78-7",
       "pubchemCid": 16132413,
@@ -3983,25 +3983,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 395,
-          "minTotalMXN": 1975,
+          "unitPriceAtMinMXN": 555,
+          "minTotalMXN": 2775,
           "ladderPerVialMXN": [
-            395,
-            315,
-            305,
-            300
+            555,
+            370,
+            355,
+            335
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 585,
-          "minTotalMXN": 2925,
+          "unitPriceAtMinMXN": 825,
+          "minTotalMXN": 4125,
           "ladderPerVialMXN": [
-            585,
-            470,
-            455,
-            440
+            825,
+            550,
+            520,
+            495
           ]
         }
       ],
@@ -4012,8 +4012,8 @@
       "name": "Survodutida",
       "enName": "Survodutide",
       "url": "https://www.limitlesssupply.mx/producto/survodutida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/survodutida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/survodutida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/survodutide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/survodutida/#spec-t",
       "line": "Análogos de GLP-1 e incretinas",
       "cas": "2805997-46-8",
       "pubchemCid": 168429725,
@@ -4025,13 +4025,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 1035,
-          "minTotalMXN": 5175,
+          "unitPriceAtMinMXN": 1460,
+          "minTotalMXN": 7300,
           "ladderPerVialMXN": [
-            1035,
-            830,
-            805,
-            780
+            1460,
+            975,
+            925,
+            875
           ]
         }
       ],
@@ -4042,8 +4042,8 @@
       "name": "Timosina Alfa-1",
       "enName": "Thymosin Alpha-1",
       "url": "https://www.limitlesssupply.mx/producto/timosina-alfa-1/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/timosina-alfa-1/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/timosina-alfa-1/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/thymosin-alpha-1/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/timosina-alfa-1/#spec-t",
       "line": "Péptidos timosínicos y catelicidinas",
       "cas": "62304-98-7",
       "pubchemCid": 16130571,
@@ -4055,25 +4055,25 @@
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 465,
-          "minTotalMXN": 2325,
+          "unitPriceAtMinMXN": 650,
+          "minTotalMXN": 3250,
           "ladderPerVialMXN": [
-            465,
-            370,
-            360,
-            350
+            650,
+            435,
+            415,
+            390
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 650,
-          "minTotalMXN": 3250,
+          "unitPriceAtMinMXN": 910,
+          "minTotalMXN": 4550,
           "ladderPerVialMXN": [
-            650,
-            520,
-            505,
-            490
+            910,
+            610,
+            580,
+            550
           ]
         }
       ],
@@ -4084,8 +4084,8 @@
       "name": "TB-500 Fragmento",
       "enName": "TB-500 Fragment (Ac-SDKP / LKKTETQ)",
       "url": "https://www.limitlesssupply.mx/producto/tb-500-fragmento/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/tb-500-fragmento/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/tb-500-fragmento/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/tb-500-fragment/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/tb-500-fragmento/#spec-t",
       "line": "Pentadecapéptidos y timosinas",
       "cas": "885340-08-9",
       "pubchemCid": null,
@@ -4097,37 +4097,37 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 270,
-          "minTotalMXN": 1350,
+          "unitPriceAtMinMXN": 380,
+          "minTotalMXN": 1900,
           "ladderPerVialMXN": [
-            270,
-            215,
-            210,
-            205
+            380,
+            255,
+            240,
+            230
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 345,
-          "minTotalMXN": 1725,
+          "unitPriceAtMinMXN": 480,
+          "minTotalMXN": 2400,
           "ladderPerVialMXN": [
-            345,
-            275,
-            265,
-            260
+            480,
+            320,
+            305,
+            290
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 445,
-          "minTotalMXN": 2225,
+          "unitPriceAtMinMXN": 630,
+          "minTotalMXN": 3150,
           "ladderPerVialMXN": [
-            445,
-            360,
-            345,
-            335
+            630,
+            420,
+            400,
+            380
           ]
         }
       ],
@@ -4138,8 +4138,8 @@
       "name": "Teriparatida",
       "enName": "Teriparatide",
       "url": "https://www.limitlesssupply.mx/producto/teriparatida/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/teriparatida/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/teriparatida/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/teriparatide/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/teriparatida/#spec-t",
       "line": "Melanocortinas y péptidos gonadales",
       "cas": "52232-67-4",
       "pubchemCid": 16133850,
@@ -4151,13 +4151,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 620,
-          "minTotalMXN": 3100,
+          "unitPriceAtMinMXN": 870,
+          "minTotalMXN": 4350,
           "ladderPerVialMXN": [
-            620,
-            495,
-            480,
-            465
+            870,
+            580,
+            555,
+            525
           ]
         }
       ],
@@ -4168,8 +4168,8 @@
       "name": "Tesamorelina",
       "enName": "Tesamorelin",
       "url": "https://www.limitlesssupply.mx/producto/tesamorelina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/tesamorelina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/tesamorelina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/tesamorelin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/tesamorelina/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": "218949-48-5",
       "pubchemCid": 16137828,
@@ -4181,49 +4181,49 @@
         {
           "label": "2 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 275,
-          "minTotalMXN": 1375,
+          "unitPriceAtMinMXN": 390,
+          "minTotalMXN": 1950,
           "ladderPerVialMXN": [
-            275,
-            220,
-            215,
-            210
+            390,
+            260,
+            250,
+            235
           ]
         },
         {
           "label": "5 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 390,
-          "minTotalMXN": 1950,
+          "unitPriceAtMinMXN": 545,
+          "minTotalMXN": 2725,
           "ladderPerVialMXN": [
-            390,
-            310,
-            300,
-            295
+            545,
+            365,
+            345,
+            330
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 555,
-          "minTotalMXN": 2775,
+          "unitPriceAtMinMXN": 780,
+          "minTotalMXN": 3900,
           "ladderPerVialMXN": [
-            555,
-            445,
-            430,
-            420
+            780,
+            520,
+            495,
+            470
           ]
         },
         {
           "label": "20 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 850,
-          "minTotalMXN": 4250,
+          "unitPriceAtMinMXN": 1200,
+          "minTotalMXN": 6000,
           "ladderPerVialMXN": [
-            850,
-            680,
-            660,
-            640
+            1200,
+            800,
+            760,
+            720
           ]
         }
       ],
@@ -4234,8 +4234,8 @@
       "name": "Tesamorelina + Ipamorelina (mezcla)",
       "enName": "Tesamorelin + Ipamorelin (blend)",
       "url": "https://www.limitlesssupply.mx/producto/tesamorelina-ipamorelina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/tesamorelina-ipamorelina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/tesamorelina-ipamorelina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/tesamorelin-ipamorelin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/tesamorelina-ipamorelina/#spec-t",
       "line": "Secretagogos de GH (GHRH/GHRP)",
       "cas": null,
       "pubchemCid": null,
@@ -4247,61 +4247,61 @@
         {
           "label": "8 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 410,
-          "minTotalMXN": 2050,
+          "unitPriceAtMinMXN": 580,
+          "minTotalMXN": 2900,
           "ladderPerVialMXN": [
-            410,
-            330,
-            320,
-            310
+            580,
+            385,
+            370,
+            350
           ]
         },
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 395,
-          "minTotalMXN": 1975,
+          "unitPriceAtMinMXN": 555,
+          "minTotalMXN": 2775,
           "ladderPerVialMXN": [
-            395,
-            315,
-            305,
-            300
+            555,
+            370,
+            355,
+            335
           ]
         },
         {
           "label": "13 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 565,
-          "minTotalMXN": 2825,
+          "unitPriceAtMinMXN": 800,
+          "minTotalMXN": 4000,
           "ladderPerVialMXN": [
-            565,
-            455,
-            440,
-            425
+            800,
+            535,
+            505,
+            480
           ]
         },
         {
           "label": "15 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 600,
-          "minTotalMXN": 3000,
+          "unitPriceAtMinMXN": 845,
+          "minTotalMXN": 4225,
           "ladderPerVialMXN": [
-            600,
-            480,
-            470,
-            455
+            845,
+            565,
+            535,
+            510
           ]
         },
         {
           "label": "17 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 565,
-          "minTotalMXN": 2825,
+          "unitPriceAtMinMXN": 800,
+          "minTotalMXN": 4000,
           "ladderPerVialMXN": [
-            565,
-            455,
-            440,
-            425
+            800,
+            535,
+            505,
+            480
           ]
         }
       ],
@@ -4312,8 +4312,8 @@
       "name": "Timalina",
       "enName": "Thymalin",
       "url": "https://www.limitlesssupply.mx/producto/timalina/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/timalina/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/timalina/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/thymalin/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/timalina/#spec-t",
       "line": "Péptidos timosínicos y catelicidinas",
       "cas": null,
       "pubchemCid": null,
@@ -4325,13 +4325,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 390,
-          "minTotalMXN": 1950,
+          "unitPriceAtMinMXN": 545,
+          "minTotalMXN": 2725,
           "ladderPerVialMXN": [
-            390,
-            310,
-            300,
-            295
+            545,
+            365,
+            345,
+            330
           ]
         }
       ],
@@ -4343,7 +4343,7 @@
       "enName": "VIP (Vasoactive Intestinal Peptide)",
       "url": "https://www.limitlesssupply.mx/producto/vip/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/vip/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/vip/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/vip/#spec-t",
       "line": "Péptidos timosínicos y catelicidinas",
       "cas": "37221-79-7",
       "pubchemCid": null,
@@ -4355,13 +4355,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 455,
-          "minTotalMXN": 2275,
+          "unitPriceAtMinMXN": 640,
+          "minTotalMXN": 3200,
           "ladderPerVialMXN": [
-            455,
-            365,
-            350,
-            340
+            640,
+            425,
+            405,
+            385
           ]
         }
       ],
@@ -4373,7 +4373,7 @@
       "enName": "Vesugen",
       "url": "https://www.limitlesssupply.mx/producto/vesugen/",
       "enUrl": "https://www.limitlesssupply.mx/en/products/vesugen/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/vesugen/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/vesugen/#spec-t",
       "line": "Bioreguladores",
       "cas": "204271-66-9",
       "pubchemCid": null,
@@ -4385,13 +4385,13 @@
         {
           "label": "10 mg",
           "minQty": 5,
-          "unitPriceAtMinMXN": 345,
-          "minTotalMXN": 1725,
+          "unitPriceAtMinMXN": 490,
+          "minTotalMXN": 2450,
           "ladderPerVialMXN": [
-            345,
-            280,
-            270,
-            260
+            490,
+            325,
+            310,
+            295
           ]
         }
       ],
@@ -4402,8 +4402,8 @@
       "name": "Agua bacteriostática extra (solo con pedido de viales)",
       "enName": "Bacteriostatic water (extra)",
       "url": "https://www.limitlesssupply.mx/producto/agua-bacteriostatica-extra/",
-      "enUrl": "https://www.limitlesssupply.mx/en/products/agua-bacteriostatica-extra/",
-      "compendioUrl": "https://www.limitlesssupply.mx/compendio/agua-bacteriostatica-extra/",
+      "enUrl": "https://www.limitlesssupply.mx/en/products/bacteriostatic-water/",
+      "compendioUrl": "https://www.limitlesssupply.mx/producto/agua-bacteriostatica-extra/#spec-t",
       "line": "Solventes y suministros",
       "cas": null,
       "pubchemCid": null,
@@ -4415,25 +4415,25 @@
         {
           "label": "3 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 200,
-          "minTotalMXN": 1000,
+          "unitPriceAtMinMXN": 280,
+          "minTotalMXN": 1400,
           "ladderPerVialMXN": [
-            200,
-            160,
-            155,
-            150
+            280,
+            190,
+            180,
+            170
           ]
         },
         {
           "label": "10 ml",
           "minQty": 5,
-          "unitPriceAtMinMXN": 205,
-          "minTotalMXN": 1025,
+          "unitPriceAtMinMXN": 290,
+          "minTotalMXN": 1450,
           "ladderPerVialMXN": [
-            205,
-            165,
-            160,
-            155
+            290,
+            195,
+            185,
+            175
           ]
         }
       ],
